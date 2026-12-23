@@ -1067,5 +1067,1007 @@
     "Pincel"
    ]
   }
+ ],
+ "cable": [
+  {
+   "pregunta": "Corta el cable del color de la píldora que Neo elige para conocer la verdad en Matrix.",
+   "opciones": [
+    "Negro",
+    "Gris",
+    "Rojo",
+    "Violeta"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la píldora que Neo rechaza en Matrix.",
+   "opciones": [
+    "Negro",
+    "Azul",
+    "Rosa",
+    "Verde"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido de Bella durante el baile de La bella y la bestia (1991).",
+   "opciones": [
+    "Naranja",
+    "Rosa",
+    "Rojo",
+    "Amarillo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de Shrek, aunque se haya bañado.",
+   "opciones": [
+    "Amarillo",
+    "Verde",
+    "Blanco",
+    "Negro"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del pelo de Ariel en La sirenita (1989).",
+   "opciones": [
+    "Negro",
+    "Rojo",
+    "Marrón",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de Úrsula en La sirenita (1989).",
+   "opciones": [
+    "Negro",
+    "Gris",
+    "Violeta",
+    "Naranja"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la nariz de Rodolfo, el reno que no necesita GPS.",
+   "opciones": [
+    "Gris",
+    "Rojo",
+    "Naranja",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido de Dorothy en El mago de Oz (1939), sin contar el blanco del estampado.",
+   "opciones": [
+    "Negro",
+    "Amarillo",
+    "Azul",
+    "Marrón"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de los zapatos mágicos de Dorothy en la película de 1939, no en el libro.",
+   "opciones": [
+    "Rosa",
+    "Verde",
+    "Azul",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del camino que conduce a la Ciudad Esmeralda.",
+   "opciones": [
+    "Naranja",
+    "Amarillo",
+    "Gris",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de la Bruja Mala del Oeste en El mago de Oz (1939).",
+   "opciones": [
+    "Azul",
+    "Naranja",
+    "Verde",
+    "Violeta"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del caballo de Gandalf llamado Sombragrís, tal como se ve en las películas de Peter Jackson, pese a su nombre.",
+   "opciones": [
+    "Gris",
+    "Rosa",
+    "Marrón",
+    "Blanco"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la túnica de Gandalf antes de su caída en Moria.",
+   "opciones": [
+    "Gris",
+    "Negro",
+    "Rosa",
+    "Rojo"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la túnica de Gandalf después de su regreso en Las dos torres.",
+   "opciones": [
+    "Blanco",
+    "Azul",
+    "Marrón",
+    "Verde"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del sable de luz de Darth Vader en la trilogía original de Star Wars.",
+   "opciones": [
+    "Azul",
+    "Rojo",
+    "Violeta",
+    "Verde"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del sable de luz de Mace Windu en Star Wars.",
+   "opciones": [
+    "Violeta",
+    "Rojo",
+    "Amarillo",
+    "Verde"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del sable de luz de Luke en El retorno del Jedi.",
+   "opciones": [
+    "Verde",
+    "Azul",
+    "Rojo",
+    "Violeta"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del sable de luz que Rey enciende al final de El ascenso de Skywalker.",
+   "opciones": [
+    "Amarillo",
+    "Azul",
+    "Verde",
+    "Violeta"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante de la armadura de los soldados de asalto imperiales clásicos de Star Wars.",
+   "opciones": [
+    "Verde",
+    "Blanco",
+    "Marrón",
+    "Azul"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del casco de Darth Vader, no del sable.",
+   "opciones": [
+    "Blanco",
+    "Marrón",
+    "Negro",
+    "Amarillo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de R2-D2, sin contar sus detalles azules.",
+   "opciones": [
+    "Gris",
+    "Blanco",
+    "Amarillo",
+    "Verde"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de Yoda, no del color de su túnica.",
+   "opciones": [
+    "Verde",
+    "Marrón",
+    "Rojo",
+    "Gris"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del dragón Chimuelo en Cómo entrenar a tu dragón.",
+   "opciones": [
+    "Negro",
+    "Rojo",
+    "Verde",
+    "Blanco"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante de la dragona Furia Luminosa en Cómo entrenar a tu dragón 3.",
+   "opciones": [
+    "Negro",
+    "Blanco",
+    "Rojo",
+    "Verde"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Mushu en Mulán (1998).",
+   "opciones": [
+    "Blanco",
+    "Negro",
+    "Verde",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del fuego que Hades lleva normalmente por cabello en Hércules (1997), cuando está tranquilo.",
+   "opciones": [
+    "Gris",
+    "Verde",
+    "Azul",
+    "Negro"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del sombrero de copa del Sombrerero Loco en la película animada Alicia en el país de las maravillas (1951).",
+   "opciones": [
+    "Rosa",
+    "Azul",
+    "Amarillo",
+    "Verde"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la camiseta habitual de Charlie Brown, sin contar el zigzag negro.",
+   "opciones": [
+    "Marrón",
+    "Amarillo",
+    "Verde",
+    "Azul"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del pelaje de Pumba, el amigo de Timón, en El rey león (1994).",
+   "opciones": [
+    "Marrón",
+    "Naranja",
+    "Rosa",
+    "Negro"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel del Genio de Aladdín (1992), antes de que pidas tus tres deseos.",
+   "opciones": [
+    "Amarillo",
+    "Blanco",
+    "Marrón",
+    "Azul"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del chaleco de Aladdín en la película animada de 1992.",
+   "opciones": [
+    "Gris",
+    "Naranja",
+    "Amarillo",
+    "Violeta"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del pantalón de Aladdín en su atuendo callejero de 1992.",
+   "opciones": [
+    "Marrón",
+    "Amarillo",
+    "Negro",
+    "Blanco"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del sombrero de Woody en Toy Story.",
+   "opciones": [
+    "Violeta",
+    "Blanco",
+    "Marrón",
+    "Azul"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Rex en Toy Story.",
+   "opciones": [
+    "Verde",
+    "Rosa",
+    "Marrón",
+    "Blanco"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de Hamm, el cerdito alcancía de Toy Story.",
+   "opciones": [
+    "Azul",
+    "Amarillo",
+    "Rosa",
+    "Negro"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del cabello de Mérida en Valiente.",
+   "opciones": [
+    "Rojo",
+    "Verde",
+    "Violeta",
+    "Azul"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido de hielo de Elsa en Frozen, después de cantar Libre soy.",
+   "opciones": [
+    "Gris",
+    "Azul",
+    "Marrón",
+    "Negro"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de Olaf, antes de que llegue el verano.",
+   "opciones": [
+    "Blanco",
+    "Gris",
+    "Amarillo",
+    "Rojo"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la nariz de Olaf, que también sirve para una ensalada.",
+   "opciones": [
+    "Naranja",
+    "Azul",
+    "Rojo",
+    "Negro"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del automóvil Rayo McQueen en Cars.",
+   "opciones": [
+    "Negro",
+    "Verde",
+    "Azul",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color predominante de Sally Carrera en Cars.",
+   "opciones": [
+    "Violeta",
+    "Verde",
+    "Marrón",
+    "Azul"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del pelaje de Sulley en Monsters, Inc., sin contar sus manchas violetas.",
+   "opciones": [
+    "Azul",
+    "Negro",
+    "Blanco",
+    "Rosa"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de Mike Wazowski en Monsters, Inc.",
+   "opciones": [
+    "Negro",
+    "Marrón",
+    "Verde",
+    "Amarillo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de Alegría en Intensamente, no de su cabello.",
+   "opciones": [
+    "Azul",
+    "Violeta",
+    "Amarillo",
+    "Verde"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de Tristeza en Intensamente.",
+   "opciones": [
+    "Amarillo",
+    "Azul",
+    "Violeta",
+    "Naranja"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de Furia en Intensamente, antes de que le salga fuego de la cabeza.",
+   "opciones": [
+    "Rojo",
+    "Naranja",
+    "Verde",
+    "Violeta"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de Desagrado en Intensamente.",
+   "opciones": [
+    "Naranja",
+    "Rojo",
+    "Violeta",
+    "Verde"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de Temor en Intensamente.",
+   "opciones": [
+    "Azul",
+    "Amarillo",
+    "Violeta",
+    "Verde"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de Ansiedad en Intensamente 2.",
+   "opciones": [
+    "Azul",
+    "Rojo",
+    "Amarillo",
+    "Naranja"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido habitual de la princesa Peach en Super Mario.",
+   "opciones": [
+    "Rojo",
+    "Amarillo",
+    "Rosa",
+    "Verde"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la gorra de Luigi, el hermano que no viste como Mario.",
+   "opciones": [
+    "Rojo",
+    "Amarillo",
+    "Verde",
+    "Rosa"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la gorra de Mario, no de su hermano.",
+   "opciones": [
+    "Rosa",
+    "Verde",
+    "Amarillo",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color predominante de Sonic, aunque corra tan rápido que no lo veas.",
+   "opciones": [
+    "Azul",
+    "Amarillo",
+    "Naranja",
+    "Blanco"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del pelaje de Pikachu.",
+   "opciones": [
+    "Naranja",
+    "Azul",
+    "Amarillo",
+    "Rosa"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Jigglypuff.",
+   "opciones": [
+    "Verde",
+    "Naranja",
+    "Rosa",
+    "Amarillo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Bulbasaur, sin contar las manchas.",
+   "opciones": [
+    "Verde",
+    "Rosa",
+    "Azul",
+    "Naranja"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Charmander.",
+   "opciones": [
+    "Verde",
+    "Azul",
+    "Naranja",
+    "Amarillo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del cuerpo de Squirtle, sin contar el caparazón.",
+   "opciones": [
+    "Verde",
+    "Amarillo",
+    "Azul",
+    "Naranja"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la máscara de Leonardo en Las Tortugas Ninja.",
+   "opciones": [
+    "Azul",
+    "Rojo",
+    "Violeta",
+    "Naranja"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la máscara de Rafael en Las Tortugas Ninja.",
+   "opciones": [
+    "Violeta",
+    "Rojo",
+    "Azul",
+    "Naranja"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la máscara de Donatello en Las Tortugas Ninja.",
+   "opciones": [
+    "Naranja",
+    "Azul",
+    "Violeta",
+    "Rojo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la máscara de Miguel Ángel en Las Tortugas Ninja.",
+   "opciones": [
+    "Violeta",
+    "Azul",
+    "Rojo",
+    "Naranja"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de Homero Simpson.",
+   "opciones": [
+    "Marrón",
+    "Rosa",
+    "Amarillo",
+    "Gris"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del cabello de Marge Simpson.",
+   "opciones": [
+    "Amarillo",
+    "Negro",
+    "Blanco",
+    "Azul"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido habitual de Lisa Simpson.",
+   "opciones": [
+    "Negro",
+    "Azul",
+    "Gris",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la camisa habitual de Ned Flanders, sin contar el suéter.",
+   "opciones": [
+    "Marrón",
+    "Rojo",
+    "Amarillo",
+    "Rosa"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel de Bob Esponja.",
+   "opciones": [
+    "Violeta",
+    "Rojo",
+    "Amarillo",
+    "Negro"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de Patricio Estrella.",
+   "opciones": [
+    "Rosa",
+    "Rojo",
+    "Gris",
+    "Naranja"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del pantalón de Bob Esponja, que no es precisamente cuadrado de color amarillo.",
+   "opciones": [
+    "Marrón",
+    "Rosa",
+    "Verde",
+    "Amarillo"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color predominante de la concha de Gary, el caracol de Bob Esponja.",
+   "opciones": [
+    "Rojo",
+    "Marrón",
+    "Azul",
+    "Rosa"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del pelaje de Scooby-Doo.",
+   "opciones": [
+    "Violeta",
+    "Marrón",
+    "Naranja",
+    "Azul"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la camiseta habitual de Shaggy en Scooby-Doo.",
+   "opciones": [
+    "Azul",
+    "Verde",
+    "Naranja",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido habitual de Daphne en Scooby-Doo.",
+   "opciones": [
+    "Naranja",
+    "Violeta",
+    "Marrón",
+    "Azul"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del suéter habitual de Vilma en Scooby-Doo.",
+   "opciones": [
+    "Azul",
+    "Naranja",
+    "Marrón",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del cuerpo de la Pantera Rosa. Sí, esa era toda la trampa.",
+   "opciones": [
+    "Rojo",
+    "Rosa",
+    "Gris",
+    "Azul"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del pelaje de Garfield, incluso cuando odia los lunes.",
+   "opciones": [
+    "Violeta",
+    "Gris",
+    "Azul",
+    "Naranja"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color predominante del pelaje de Snoopy, sin contar sus orejas negras.",
+   "opciones": [
+    "Blanco",
+    "Gris",
+    "Marrón",
+    "Violeta"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del plumaje de Woodstock, el amigo de Snoopy.",
+   "opciones": [
+    "Blanco",
+    "Amarillo",
+    "Negro",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la capa de Caperucita Roja en el cuento tradicional.",
+   "opciones": [
+    "Rojo",
+    "Negro",
+    "Blanco",
+    "Naranja"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la ballena que persigue el capitán Ahab en Moby Dick.",
+   "opciones": [
+    "Verde",
+    "Blanco",
+    "Negro",
+    "Amarillo"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del caballo que da nombre a la novela Black Beauty de Anna Sewell.",
+   "opciones": [
+    "Rosa",
+    "Violeta",
+    "Azul",
+    "Negro"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del huevo que da nombre al libro Huevos verdes con jamón del Dr. Seuss.",
+   "opciones": [
+    "Verde",
+    "Rojo",
+    "Rosa",
+    "Gris"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color de la piel del Grinch en la película de Jim Carrey.",
+   "opciones": [
+    "Gris",
+    "Verde",
+    "Azul",
+    "Violeta"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del sombrero de Paddington en las películas de 2014 y 2017.",
+   "opciones": [
+    "Rojo",
+    "Marrón",
+    "Negro",
+    "Gris"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del abrigo de Paddington en esas mismas películas.",
+   "opciones": [
+    "Blanco",
+    "Amarillo",
+    "Azul",
+    "Violeta"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del vestido de Isabela Madrigal al comienzo de Encanto, antes de su transformación multicolor.",
+   "opciones": [
+    "Azul",
+    "Amarillo",
+    "Blanco",
+    "Violeta"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color del atuendo principal de Bruno Madrigal en Encanto.",
+   "opciones": [
+    "Blanco",
+    "Amarillo",
+    "Rosa",
+    "Verde"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color pastel que da título a la canción de Belanova.",
+   "opciones": [
+    "Marrón",
+    "Rosa",
+    "Negro",
+    "Gris"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del cielo que da título a la canción Cielo rojo, popularizada por Flor Silvestre.",
+   "opciones": [
+    "Marrón",
+    "Azul",
+    "Rojo",
+    "Amarillo"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del caballo que da título a la canción Caballo prieto azabache.",
+   "opciones": [
+    "Marrón",
+    "Negro",
+    "Blanco",
+    "Gris"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color del caballo que da título a la canción El caballo blanco de José Alfredo Jiménez.",
+   "opciones": [
+    "Azul",
+    "Blanco",
+    "Verde",
+    "Marrón"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de la camisa que da título a la canción de Juanes.",
+   "opciones": [
+    "Negro",
+    "Blanco",
+    "Azul",
+    "Rosa"
+   ],
+   "correcta": 1
+  },
+  {
+   "pregunta": "Corta el cable del color del submarino que da título a la canción Yellow Submarine de The Beatles.",
+   "opciones": [
+    "Marrón",
+    "Verde",
+    "Blanco",
+    "Amarillo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la lluvia que da título a Purple Rain de Prince.",
+   "opciones": [
+    "Negro",
+    "Gris",
+    "Rojo",
+    "Violeta"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de los zapatos de gamuza que da título a Blue Suede Shoes.",
+   "opciones": [
+    "Negro",
+    "Violeta",
+    "Azul",
+    "Verde"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color del automóvil que da título a Little Red Corvette de Prince.",
+   "opciones": [
+    "Blanco",
+    "Rosa",
+    "Naranja",
+    "Rojo"
+   ],
+   "correcta": 4
+  },
+  {
+   "pregunta": "Corta el cable del color de la luna que da título a una canción de Soda Stereo del álbum Dynamo.",
+   "opciones": [
+    "Marrón",
+    "Rosa",
+    "Rojo",
+    "Blanco"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color de la rosa que cultiva José Martí en su célebre poema de Versos sencillos.",
+   "opciones": [
+    "Rojo",
+    "Blanco",
+    "Azul",
+    "Naranja"
+   ],
+   "correcta": 2
+  },
+  {
+   "pregunta": "Corta el cable del color de los zapatos mágicos de Dorothy en la novela original de L. Frank Baum.",
+   "opciones": [
+    "Azul",
+    "Verde",
+    "Plateado",
+    "Gris"
+   ],
+   "correcta": 3
+  },
+  {
+   "pregunta": "Corta el cable del color metálico de C-3PO en la mayor parte de la trilogía original.",
+   "opciones": [
+    "Dorado",
+    "Blanco",
+    "Verde",
+    "Rosa"
+   ],
+   "correcta": 1
+  }
  ]
 }

@@ -437,6 +437,7 @@ async function pantallaCrearSala(modo = 'central') {
         <label><input type="checkbox" name="tipo" value="estimacion" checked> Estimación numérica</label>
         <label><input type="checkbox" name="tipo" value="quien" checked> ¿Quién de los participantes…?</label>
         <label><input type="checkbox" name="tipo" value="dilema" checked> Dilema moral</label>
+        <label><input type="checkbox" name="tipo" value="cable" checked> 💣 Corta el cable</label>
       </div>
       <label>Parejas en relacionar columnas</label>
       <div class="tipos">
@@ -527,6 +528,9 @@ function contenidoCentral() {
       if (suspenso) clase = 'suspenso-opcion';
       return `<div class="opcion ${clase}"><span class="letra">${LETRAS[i]}</span><span>${esc(op)}</span>${revelando && i + 1 === p.correcta ? '<span class="paloma">✔</span>' : ''}</div>`;
     }).join('')}</div>`;
+  } else if (p.tipo === 'cable') {
+    interior = `<div class="categoria">Pregunta ${estado.ronda} de ${estado.config.rondas} · 💣 Corta el cable</div>`
+      + bombaHTML(p, revelando ? p.correcta : null, revelando ? p.correcta : null);
   } else if (p.tipo === 'relacionar') {
     interior += `<div class="columnas">
       <div class="columna"><h3>Columna A–${LETRAS[p.izquierda.length - 1]}</h3>${p.izquierda.map((t, i) =>
@@ -1111,6 +1115,31 @@ function controlesAnfitrion() {
 }
 
 
+const COLORES_CABLE = {
+  Rojo: '#e63946', Azul: '#2f7fe0', Verde: '#35b558', Amarillo: '#f4c20d',
+  Naranja: '#f07f13', Rosa: '#f27bb5', Violeta: '#8b5cf6', Negro: '#23232b',
+  Blanco: '#f5f5f0', Gris: '#8d9299', 'Marrón': '#8a5a33', Dorado: '#d4af37', Plateado: '#c0c6cc',
+};
+function bombaHTML(p, elegida, correcta) {
+  const estadoBomba = correcta == null ? '' : (elegida === correcta ? 'desactivada' : 'explotada');
+  return `<div class="bomba ${estadoBomba}">
+    <div class="bomba-panel">
+      <div class="bomba-pantalla">${correcta == null ? esc(p.texto)
+        : (elegida === correcta ? '✔ DESACTIVADA' : '💥 ¡BOOM!')}</div>
+      <div class="bomba-luces"><span></span><span></span><span></span></div>
+    </div>
+    <div class="cables">${p.opciones.map((op, i) => {
+      const color = COLORES_CABLE[op] || '#888';
+      const cortado = elegida === i + 1 || correcta === i + 1;
+      const apagado = (elegida != null && elegida !== i + 1) || (correcta != null && correcta !== i + 1);
+      return `<button class="cable ${cortado ? 'cortado' : ''} ${apagado ? 'apagado' : ''}"
+        data-opcion="${i + 1}" ${elegida != null || correcta != null ? 'disabled' : ''}
+        style="--cable:${color}" aria-label="Cable ${esc(op)}">
+        <span class="cable-linea"></span><span class="cable-nombre">${esc(op)}</span></button>`;
+    }).join('')}</div>
+  </div>`;
+}
+
 function interfazRespuesta(mio) {
   const p = estado.pregunta;
   const yaRespondi = Boolean(mio?.respondio);
@@ -1119,6 +1148,7 @@ function interfazRespuesta(mio) {
         <button class="opcion" data-opcion="${i + 1}" ${yaRespondi ? 'disabled' : ''}>
           <span class="letra">${LETRAS[i]}</span>${esc(op)}</button>`).join('')}</div>`;
   }
+  if (p.tipo === 'cable') return bombaHTML(p, yaRespondi ? miRespuesta : null, null);
   if (p.tipo === 'relacionar') {
     const completa = parejas.every((x) => x != null);
     return `<p class="espera instruccion-moderada">Toca un elemento de la izquierda y luego su pareja de la derecha. ${Math.round(1000 / p.izquierda.length)} puntos por pareja correcta.</p>
@@ -1177,6 +1207,12 @@ function textoRevelacionJugador(mio) {
     const acerte = miRespuesta === p.correcta;
     return `<h1>${miRespuesta == null ? '⏰ Sin respuesta' : acerte ? '🎉 ¡Correcto!' : '😅 Incorrecto'}</h1>
       <p class="espera">La respuesta era la ${LETRAS[p.correcta - 1]}: ${esc(p.opciones[p.correcta - 1])}</p>`;
+  }
+  if (p.tipo === 'cable') {
+    const acerte = miRespuesta === p.correcta;
+    return bombaHTML(p, miRespuesta, p.correcta)
+      + `<h1>${miRespuesta == null ? '💥 ¡Explotó! Sin respuesta' : acerte ? '🎉 ¡Desactivada! +1,000' : '💥 ¡Explotó!'}</h1>
+      <p class="espera">El cable correcto era el ${esc(p.opciones[p.correcta - 1].toLowerCase())}.</p>`;
   }
   if (p.tipo === 'relacionar') {
     const aciertos = Array.isArray(miRespuesta)
