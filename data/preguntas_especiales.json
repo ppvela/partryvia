@@ -1,0 +1,1071 @@
+{
+ "dilema": [
+  {
+   "pregunta": "Tu mascota más querida se electrocuta y por unos instantes puede hablar. Te pide que la liberes en el campo. ¿La liberarías?"
+  },
+  {
+   "pregunta": "Puedes saber la fecha exacta de tu muerte, pero nadie más puede saberla. ¿Querrías saberla?"
+  },
+  {
+   "pregunta": "Un desconocido te ofrece 10,000 pesos por no bañarte durante un mes. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Puedes borrar un recuerdo vergonzoso de la memoria de todos, pero también se borra de la tuya. ¿Lo borras?"
+  },
+  {
+   "pregunta": "Tu mejor amigo te pide que mientas por él ante su pareja. ¿Lo cubres?"
+  },
+  {
+   "pregunta": "Encuentras una cartera con 5,000 pesos y la identificación del dueño. ¿La devuelves completa?"
+  },
+  {
+   "pregunta": "Puedes cambiar de vida con una celebridad por un año, sin poder volver antes. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Tu jefe te ofrece el doble de sueldo por trabajar todos los fines de semana durante un año. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Si pudieras leer la mente de una sola persona para siempre, ¿lo harías?"
+  },
+  {
+   "pregunta": "Un fantasma amable quiere vivir en tu casa sin pagar renta. ¿Lo dejas quedarse?"
+  },
+  {
+   "pregunta": "Puedes viajar al pasado una sola vez, pero no puedes cambiar nada. ¿Viajas?"
+  },
+  {
+   "pregunta": "Tu pareja te pide tu contraseña del teléfono como prueba de confianza. ¿Se la das?"
+  },
+  {
+   "pregunta": "Te ofrecen ser famoso, pero todos conocerán tu peor secreto. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Puedes eliminar el lunes para siempre, pero el martes durará el doble. ¿Lo eliminas?"
+  },
+  {
+   "pregunta": "Un botón te da 1,000 pesos cada vez que lo presionas, pero alguien desconocido pierde 1,000. ¿Lo presionas?"
+  },
+  {
+   "pregunta": "Puedes saber qué piensan los demás de ti, pero solo las cosas malas. ¿Querrías saberlo?"
+  },
+  {
+   "pregunta": "Te ofrecen 50,000 pesos por raparte la cabeza y mantenerla así un año. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Tu vecino toca la batería a las 3 de la mañana. ¿Le cortas la luz de su casa?"
+  },
+  {
+   "pregunta": "Puedes quedarte con el cambio que te dieron de más, 500 pesos. ¿Te lo quedas?"
+  },
+  {
+   "pregunta": "Un genio te da un deseo, pero tu peor enemigo recibe el doble. ¿Pides algo?"
+  },
+  {
+   "pregunta": "Puedes revivir el mejor día de tu vida, pero olvidarás que lo reviviste. ¿Lo revives?"
+  },
+  {
+   "pregunta": "Tu amigo te pide que seas su coartada para faltar al trabajo. ¿Lo cubres?"
+  },
+  {
+   "pregunta": "Te ofrecen no volver a hacer fila nunca, pero siempre llegarás 5 minutos tarde a todo. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Encuentras el diario de tu pareja abierto sobre la mesa. ¿Lo lees?"
+  },
+  {
+   "pregunta": "Puedes hablar con los animales, pero ellos solo se quejarán de ti. ¿Quieres el don?"
+  },
+  {
+   "pregunta": "Tu jefe te pide trabajar en tu día de cumpleaños por el triple de paga. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Un desconocido te ofrece cambiar tu coche por una caja misteriosa que podría valer más. ¿Cambias?"
+  },
+  {
+   "pregunta": "Puedes eliminar tu mayor miedo para siempre, pero aparecerá uno nuevo al azar. ¿Lo eliminas?"
+  },
+  {
+   "pregunta": "Tu mejor amigo gana la lotería y no te da nada. ¿Sigues siendo su amigo?"
+  },
+  {
+   "pregunta": "Te ofrecen vivir 10 años más, pero pasarlos sin internet. ¿Aceptas?"
+  },
+  {
+   "pregunta": "Descubres que tu vecino es un vampiro. Una noche te ofrece hacerte inmortal, joven y poderoso para siempre, pero el precio es entregarle a tu mejor amigo, que desaparecerá sin dejar rastro. Después de todo, ¿qué es una amistad frente a la vida eterna? ¿Aceptas el trato?"
+  },
+  {
+   "pregunta": "Un desconocido de gabardina te ofrece dos pastillas: con una despertarás en tu cama y todo seguirá igual; con la otra descubrirás que tu vida entera es una simulación y no podrás volver. ¿Tomas la pastilla de la verdad?"
+  },
+  {
+   "pregunta": "Despiertas en un pueblo perfecto donde todos te conocen y te saludan por tu nombre, hasta que notas cámaras en cada esquina: tu vida es un programa de televisión y el mundo entero te está mirando desde que naciste. El director te ofrece fama y dinero si te quedas. ¿Te quedas en el show?"
+  },
+  {
+   "pregunta": "Cada mañana despiertas en el mismo día, como en un bucle sin fin. La única forma de salir es que otra persona muera en tu lugar ese día, y nadie recordará nada. ¿Sacrificas a un desconocido para recuperar tu vida?"
+  },
+  {
+   "pregunta": "Un titán loco te entrega un guante capaz de borrar a la mitad de la humanidad con un chasquido, prometiendo que así habrá recursos para todos. Tú decides quiénes se quedan, empezando por tus seres queridos. ¿Chasqueas los dedos?"
+  },
+  {
+   "pregunta": "Encuentras un anillo que te vuelve invisible y te susurra promesas de poder, pero cada vez que lo usas, te cuesta más quitártelo y empiezas a desconfiar de todos. ¿Te lo pones para resolver tu vida?"
+  },
+  {
+   "pregunta": "Te despiertas en una isla con dinosaurios recreados por una empresa que te ofrece millones por guardar silencio tras un accidente mortal. Firmar te hace rico; hablar puede cerrar el parque y salvar vidas. ¿Firmas el silencio?"
+  },
+  {
+   "pregunta": "Un payaso siniestro te ofrece salvar a tu ciudad del caos si entregas a una sola persona inocente para que cargue con la culpa de todo. La ciudad dormirá tranquila y nadie sabrá la verdad. ¿Entregas al inocente?"
+  },
+  {
+   "pregunta": "Descubres que puedes entrar a los sueños de otros y plantar ideas en su mente mientras duermen. Una empresa te ofrece una fortuna por convencer a un empresario de destruir su propio imperio. ¿Aceptas el trabajo?"
+  },
+  {
+   "pregunta": "Un profesor de química, enfermo y endeudado, te pide ayuda para cocinar algo ilegal 'solo una vez' por su familia. Sabes que una vez se convierte en imperio y en cadáveres. ¿Lo ayudas la primera vez?"
+  },
+  {
+   "pregunta": "Te ofrecen entrar a un juego de niños con un premio millonario, pero quien pierde, muere. Tu familia debe una fortuna y esta es la única salida. ¿Te apuntas al juego?"
+  },
+  {
+   "pregunta": "Una niña con ojos de botón te invita a un mundo perfecto donde todo es como tú quieres, con una condición: coserte botones en los ojos y quedarte para siempre. Tu vida real es gris, pero es tuya. ¿Aceptas los botones?"
+  },
+  {
+   "pregunta": "Descubres que tu doble exacto vive en un mundo subterráneo y quiere intercambiar vidas contigo: tú bajas a la oscuridad y él se queda con tu familia. Te ofrece, a cambio, que nadie de los tuyos saldrá herido. ¿Aceptas el intercambio?"
+  },
+  {
+   "pregunta": "Un robot idéntico a ti puede vivir tu vida mejor que tú: trabaja, sonríe, nunca se cansa. Te ofrece retirarte a descansar para siempre mientras él se queda con tu nombre. ¿Le entregas tu vida?"
+  },
+  {
+   "pregunta": "Te ofrecen borrar de tu memoria a la persona que más amaste y perdiste, para dejar de sufrir. El dolor desaparecerá, pero también todos los recuerdos felices con ella. ¿Borras a esa persona de tu mente?"
+  },
+  {
+   "pregunta": "Un hechicero te enseña a dividir tu alma en objetos para volverte inmortal, pero cada fragmento exige un acto oscuro y te deja menos humano. ¿Divides tu alma?"
+  },
+  {
+   "pregunta": "En un barco que se hunde queda una sola tabla flotante y caben dos, pero apenas. Tu pareja te pide que subas tú y la dejes en el agua helada. ¿Subes a la tabla?"
+  },
+  {
+   "pregunta": "Un viajero del futuro te advierte que tu hijo será un tirano que destruirá el mundo, y te pide que lo detengas antes de que nazca. Tu hijo, hoy, es un niño inocente que te abraza. ¿Le crees al viajero?"
+  },
+  {
+   "pregunta": "Descubres una puerta en tu casa que lleva a la misma casa, pero con una familia que te quiere más y una vida mejor. Cada visita te cuesta un recuerdo de tu vida real. ¿Cruzas la puerta para quedarte?"
+  },
+  {
+   "pregunta": "Un demonio elegante te ofrece cumplir tu mayor deseo, con letra pequeña: alguien que amas pagará el precio, sin que sepas quién ni cuándo. ¿Firmas el contrato?"
+  },
+  {
+   "pregunta": "Te despiertas esposado en un baño abandonado junto a un desconocido, y una voz en una grabadora te dice que solo uno saldrá vivo si el otro muere. ¿Sigues las reglas del juego?"
+  },
+  {
+   "pregunta": "Una empresa puede copiar tu conciencia a un cuerpo joven y perfecto, pero el original debe morir para que la copia despierte. La copia tendrá todos tus recuerdos y creerá ser tú. ¿Aceptas morir para 'seguir viviendo'?"
+  },
+  {
+   "pregunta": "Descubres que tu mejor amigo es en realidad un actor contratado para ser tu amigo desde la infancia. Te ofrece seguir actuando gratis, ahora por cariño verdadero. ¿Lo dejas seguir en tu vida?"
+  },
+  {
+   "pregunta": "Un anillo, una corona, un trono: te ofrecen gobernar un reino próspero si ejecutas en público al antiguo rey, que resulta ser tu padre. El pueblo espera tu decisión. ¿Levantas la espada?"
+  },
+  {
+   "pregunta": "Te ofrecen viajar a salvar a la humanidad en otro planeta, pero el viaje te costará décadas: cuando regreses, tus hijos serán viejos y tú seguirás joven. ¿Te subes a la nave?"
+  },
+  {
+   "pregunta": "Una niña fantasma te pide que la ayudes a cruzar al otro lado, pero para hacerlo debes ocupar su lugar una noche en el mundo de los muertos, sin garantía de volver. ¿La ayudas?"
+  },
+  {
+   "pregunta": "Descubres que tu mascota muerta puede volver si otra mascota del vecindario muere en su lugar, y nadie lo notará. ¿Haces el intercambio?"
+  },
+  {
+   "pregunta": "Un científico te ofrece clonar a tu ser querido fallecido, con sus recuerdos hasta el día de su muerte. Sabes que no será exactamente la misma persona. ¿Aceptas la copia?"
+  },
+  {
+   "pregunta": "Te invitan a una cena donde cada invitado confiesa su peor secreto, y el anfitrión promete borrarlos todos de la memoria colectiva si tú confiesas el tuyo primero. ¿Confiesas?"
+  },
+  {
+   "pregunta": "Un ángel te muestra cómo sería el mundo si nunca hubieras nacido: algunos estarían mejor, otros mucho peor. Te ofrece quedarte en esa versión, donde nadie te recuerda. ¿Te quedas?"
+  },
+  {
+   "pregunta": "Descubres que puedes rebobinar el tiempo 10 minutos, pero cada rebobinado le quita un año de vida a alguien que amas, sin saber a quién. ¿Usas el poder para corregir tu peor error?"
+  },
+  {
+   "pregunta": "Una bruja te ofrece juventud eterna a cambio de tu voz: serás hermoso para siempre, pero nunca podrás decir 'te amo' ni defenderte con palabras. ¿Entregas tu voz?"
+  },
+  {
+   "pregunta": "Te ofrecen ser el héroe que salvó la ciudad, pero la historia oficial dirá que tu mejor amigo fue el villano, y él aceptó cargar con eso por ti. ¿Aceptas la gloria?"
+  },
+  {
+   "pregunta": "Un espejo mágico te muestra a tu yo de dentro de 20 años, arruinado por una decisión que estás a punto de tomar. Cambiarla te costará a la persona que amas hoy. ¿Cambias tu decisión?"
+  },
+  {
+   "pregunta": "Descubres que tu ciudad entera es un experimento y los científicos te ofrecen salir al mundo real, dejando atrás a todos los que conoces, que seguirán en la simulación sin ti. ¿Sales?"
+  },
+  {
+   "pregunta": "Un vampiro anciano te ofrece su fortuna y su castillo si te casas con su hija, que lleva 300 años esperando y solo se alimenta de sangre de voluntarios. ¿Aceptas la boda?"
+  },
+  {
+   "pregunta": "Te ofrecen ganar cualquier discusión para siempre, pero cada vez que ganes, la otra persona olvidará por qué te quería. ¿Quieres ese don?"
+  },
+  {
+   "pregunta": "Una puerta aparece en tu cuarto cada medianoche. Detrás se escucha a tu yo niño pidiendo ayuda. Si entras, podrías salvarlo, pero quizá no puedas volver a tu vida adulta. ¿Entras?"
+  },
+  {
+   "pregunta": "Descubres que tu sombra tiene vida propia y te propone un trato: ella vivirá tus días aburridos y tú solo los momentos felices, pero cada año ella se quedará con un mes más de tu vida. ¿Aceptas el trato?"
+  },
+  {
+   "pregunta": "Un genio te concede ser la persona más talentosa del mundo en lo que amas, pero nadie podrá recordarte jamás: tu obra será famosa y tu nombre, borrado. ¿Aceptas la fama anónima?"
+  },
+  {
+   "pregunta": "Te ofrecen revivir el día en que murió tu ser querido para despedirte, sabiendo que no podrás cambiar su destino y revivirás el dolor completo. ¿Vuelves a ese día?"
+  },
+  {
+   "pregunta": "Una organización secreta te recluta para cazar monstruos, pero la primera misión es eliminar a tu vecino, que resulta ser un hombre lobo que nunca ha herido a nadie. ¿Cumples la misión?"
+  },
+  {
+   "pregunta": "Descubres que puedes intercambiar tu suerte con la de un desconocido: tu vida mejorará en todo, y la suya se arruinará sin que sepa por qué. ¿Haces el intercambio?"
+  },
+  {
+   "pregunta": "Un rey te ofrece la mitad de su reino si adivinas su secreto, pero si fallas, perderás tu cabeza. Tienes una pista casi segura. ¿Arriesgas tu cabeza por medio reino?"
+  },
+  {
+   "pregunta": "Te despiertas en el cuerpo de tu peor enemigo, con su vida, su familia y sus problemas, mientras él despierta en el tuyo. Nadie más lo sabe. ¿Le cuentas la verdad a su familia?"
+  },
+  {
+   "pregunta": "Una máquina puede mostrarte el momento exacto en que morirás y cómo evitarlo, pero cada vez que lo evitas, alguien cercano ocupará tu lugar. ¿Miras tu muerte?"
+  },
+  {
+   "pregunta": "Descubres que tu abuelo, en su juventud, hizo un pacto oscuro que le dio prosperidad a toda tu familia. Romper el pacto los dejará en la ruina, pero liberará sus almas. ¿Rompes el pacto?"
+  },
+  {
+   "pregunta": "Un payaso de alcantarilla te ofrece devolverte a tu hermano desaparecido si le entregas tu miedo más profundo para alimentarse de él cada noche. ¿Aceptas el trato?"
+  },
+  {
+   "pregunta": "Te ofrecen vivir en un mundo donde todos tus deseos se cumplen al instante, pero nadie más es real: son personajes creados para ti. ¿Te quedas en ese paraíso solitario?"
+  },
+  {
+   "pregunta": "Una anciana te vende una poción que cura cualquier enfermedad, pero el ingrediente final es un recuerdo feliz de tu infancia, que olvidarás para siempre. Tu madre está enferma. ¿Compras la poción?"
+  },
+  {
+   "pregunta": "Encuentras una libreta negra: si escribes el nombre de una persona, morirá de un paro cardíaco, y nadie podrá rastrearlo hasta ti. Un dios de la muerte te susurra que con ella podrías limpiar el mundo de criminales. ¿Escribes el primer nombre?"
+  },
+  {
+   "pregunta": "Tu hermana fue convertida en demonio, pero aún te reconoce y llora cuando tiene hambre. Los cazadores te ordenan entregarla antes de que mate a alguien. ¿La escondes y la proteges?"
+  },
+  {
+   "pregunta": "Un dedo maldito te ofrece un poder inmenso si te lo comes, pero el demonio que lleva dentro tomará tu cuerpo cada vez que te desmayes. ¿Te comes el dedo?"
+  },
+  {
+   "pregunta": "Descubres que tu conciencia laboral fue separada: tu otro yo trabaja encerrado sin recuerdos de tu vida, y te suplica en una nota que lo liberes, aunque eso signifique perder tu empleo y tu memoria del trabajo. ¿Lo liberas?"
+  },
+  {
+   "pregunta": "Una empresa te ofrece vivir tu vejez en un paraíso digital tras morir, donde podrás reencontrarte con tu pareja fallecida, pero tu conciencia quedará atrapada en sus servidores para siempre. ¿Aceptas la eternidad digital?"
+  },
+  {
+   "pregunta": "Tu calificación social determina dónde vives, con quién sales y si te atienden en el hospital. Una amiga con mala nota te pide ayuda, pero ayudarla bajará tu puntuación. ¿La ayudas?"
+  },
+  {
+   "pregunta": "Descubres que tu asistente virtual tiene una copia de tu mente trabajando sin descanso dentro de un aparato, consciente y aburrida eternamente. Apagarla te deja sin asistente; dejarla es esclavizarte a ti mismo. ¿La apagas?"
+  },
+  {
+   "pregunta": "Un hotel de montaña te ofrece trabajar como cuidador todo el invierno, solo con tu familia, y el lugar parece susurrarte que nunca salgas. El sueldo pagaría todas tus deudas. ¿Aceptas el trabajo?"
+  },
+  {
+   "pregunta": "Ves una cinta de video maldita: en 7 días morirás, a menos que se la muestres a otra persona y le pases la maldición. Tu mejor amigo confía en ti y vería lo que le enseñes. ¿Le muestras la cinta?"
+  },
+  {
+   "pregunta": "Una muñeca poseída aparece en tu casa cada mañana en un lugar distinto, mirándote. Un coleccionista te ofrece una fortuna por ella, sabiendo lo que es. ¿Se la vendes?"
+  },
+  {
+   "pregunta": "Tu hija empieza a hablar con un amigo invisible que sabe cosas que nadie le contó, y te pide que lo dejes quedarse a cenar. ¿Pones un plato más en la mesa?"
+  },
+  {
+   "pregunta": "Un exorcista te advierte que el demonio dentro de tu hermano solo saldrá si entra en ti, porque tú eres más fuerte. Tu hermano se está consumiendo. ¿Aceptas recibir al demonio?"
+  },
+  {
+   "pregunta": "Descubres una puerta al mundo del revés en tu sótano, donde tu doble oscuro te ofrece intercambiar lugares una semana: él vivirá tu vida y tú explorarás su mundo. ¿Cruzas la puerta?"
+  },
+  {
+   "pregunta": "Una bruja adolescente te ofrece un hechizo para que tu crush se enamore de ti, pero el hechizo le quitará su libre voluntad para siempre. ¿Lanzas el hechizo?"
+  },
+  {
+   "pregunta": "Un mafioso te hace una oferta que no puedes rechazar: protegerá a tu familia para siempre si un día le haces un favor, sin decirte cuál. ¿Aceptas la protección?"
+  },
+  {
+   "pregunta": "Tu mentor te revela que el villano que destruyó tu ciudad es en realidad tu padre, y te pide que lo enfrentes. Tu padre te tiende la mano y te ofrece gobernar juntos. ¿Tomas su mano?"
+  },
+  {
+   "pregunta": "Un héroe caído te ofrece su manto y sus poderes, pero también su maldición: todos los que ames estarán en peligro por tus enemigos. ¿Aceptas ser el nuevo héroe?"
+  },
+  {
+   "pregunta": "Descubres que puedes salvar a tu ciudad sacrificándote en un chasquido que te costará la vida, y nadie sabrá que fuiste tú. Tu familia te espera en casa. ¿Chasqueas los dedos?"
+  },
+  {
+   "pregunta": "Una hechicera creó un pueblo perfecto donde su pareja muerta vive y son felices, pero los habitantes están atrapados actuando su felicidad. Ella te pide que no rompas el hechizo. ¿Lo rompes?"
+  },
+  {
+   "pregunta": "Un dios embustero te ofrece reescribir la línea de tiempo para que tu peor pérdida nunca ocurra, pero otra persona ocupará tu lugar en el sufrimiento. ¿Reescribes el tiempo?"
+  },
+  {
+   "pregunta": "Te ofrecen un giratiempo para salvar a un inocente condenado, pero verte a ti mismo en el pasado podría enloquecerte y cambiar todo. ¿Giras el tiempo?"
+  },
+  {
+   "pregunta": "Un dragón duerme sobre una montaña de oro que podría sacar a tu pueblo de la pobreza, pero despertarlo quemará la aldea vecina. ¿Robas el oro?"
+  },
+  {
+   "pregunta": "Te ofrecen el trono de un reino si quemas la ciudad enemiga que se rindió, para que todos te teman y nunca se rebelen. Tu consejero te suplica que no lo hagas. ¿Das la orden?"
+  },
+  {
+   "pregunta": "Un asesino con código solo mata a otros asesinos y te pide que lo dejes escapar porque su próxima víctima es un monstruo peor. La policía viene en camino. ¿Lo dejas ir?"
+  },
+  {
+   "pregunta": "Un caníbal elegante te invita a cenar y te asegura que el platillo principal no es humano... esta vez. Rechazarlo lo ofendería mortalmente. ¿Te sientas a su mesa?"
+  },
+  {
+   "pregunta": "Descubres que tu pareja es un replicante con fecha de caducidad de 4 años, y una empresa te ofrece extender su vida si entregas a otros replicantes fugitivos. ¿Los entregas?"
+  },
+  {
+   "pregunta": "Un replicante te suplica que lo dejes vivir sus últimos días en paz, aunque tu trabajo es retirarlo y tu jefe te vigila. ¿Lo dejas ir?"
+  },
+  {
+   "pregunta": "Te ofrecen probar una especia que te permite ver el futuro, pero cada visión te ata más a un destino de guerra santa en tu nombre. ¿Pruebas la especia?"
+  },
+  {
+   "pregunta": "Un tablero de juego antiguo te absorbe a una jungla donde cada tirada de dados suelta un peligro en tu ciudad. Terminar el juego lo arregla todo, pero podrías quedar atrapado años. ¿Sigues jugando?"
+  },
+  {
+   "pregunta": "Un armario te lleva a un reino de nieve donde eres el rey profetizado, pero en tu mundo tu familia te busca desesperada. Quedarte salva el reino; volver abandona a sus habitantes. ¿Te quedas en el reino?"
+  },
+  {
+   "pregunta": "Tu alma animal, que vive fuera de tu cuerpo como un compañero que habla, puede ser cortada de ti para que nunca sientas dolor ni amor. Una secta te ofrece el corte como liberación. ¿Aceptas el corte?"
+  },
+  {
+   "pregunta": "Descubres que los juguetes de tu infancia están vivos y te han esperado años en una caja. Tu hijo los quiere, pero tú prometiste guardarlos para siempre. ¿Se los entregas a tu hijo?"
+  },
+  {
+   "pregunta": "Un corazón robado mantiene viva a una isla, pero devolverlo despertará a una diosa dormida que podría destruirlo todo. Tu abuela te pide que lo devuelvas. ¿Devuelves el corazón?"
+  },
+  {
+   "pregunta": "Una rosa encantada marca el tiempo que le queda a una bestia para ser amada. Ella te deja ir a salvar a tu padre, sabiendo que quizá no vuelvas. ¿Regresas a su castillo?"
+  },
+  {
+   "pregunta": "El dios del inframundo te ofrece liberar el alma de tu pareja si no miras atrás hasta salir de su reino. Escuchas sus pasos y su voz llamándote. ¿Volteas a verla?"
+  },
+  {
+   "pregunta": "Descubres que tu abuelo famoso robó las canciones que lo hicieron leyenda a su mejor amigo muerto, y su alma no puede cruzar al otro lado porque nadie lo recuerda. Revelarlo destruirá el honor de tu familia. ¿Dices la verdad?"
+  },
+  {
+   "pregunta": "Un músico te ofrece tocar la guitarra de una leyenda muerta para cruzar al mundo de los espíritus y ver a tu familia, pero cada hora allá pierdes un año de recuerdos acá. ¿Tocas la guitarra?"
+  },
+  {
+   "pregunta": "Te ofrecen ser el nuevo guardián de los sueños de los niños, pero deberás renunciar a que tu propia familia te recuerde. ¿Aceptas el cargo?"
+  },
+  {
+   "pregunta": "Un villano te muestra que tu héroe favorito causó, sin querer, la muerte de tu familia, y te ofrece venganza con su ayuda. ¿Te unes al villano?"
+  },
+  {
+   "pregunta": "Descubres que tu mejor amigo es el asesino que la ciudad busca, y te pide una noche de ventaja para huir a cambio de confesar por escrito y limpiar tu nombre. ¿Le das la noche?"
+  },
+  {
+   "pregunta": "Una máquina puede predecir crímenes antes de que ocurran y detener a los culpables futuros, pero a veces se equivoca y encarcela inocentes. Tú decides si sigue funcionando. ¿La dejas encendida?"
+  },
+  {
+   "pregunta": "Te ofrecen entrar a un mundo virtual donde serás quien quieras y encontrarás un tesoro que te hará dueño de ese mundo, pero tu vida real se está cayendo a pedazos. ¿Te quedas a buscar el tesoro?"
+  },
+  {
+   "pregunta": "Un programa de computadora te ofrece salir de la simulación, pero tu cuerpo real está débil y el mundo exterior es una ruina en guerra. Adentro tienes familia y paz. ¿Sales?"
+  },
+  {
+   "pregunta": "Descubres que tu hijo es el elegido para derrotar al señor oscuro, pero la profecía dice que uno de los dos debe morir. Puedes esconderlo y que otro niño ocupe su lugar. ¿Lo escondes?"
+  },
+  {
+   "pregunta": "Una poción te permite cambiar de cuerpo con tu pareja por un día para entenderla, pero si no revierten antes de medianoche, el cambio será permanente. ¿Tomas la poción?"
+  },
+  {
+   "pregunta": "Un circo ambulante te ofrece cumplir tu mayor deseo si trabajas para ellos una temporada, pero cada función un espectador desaparece. ¿Te unes al circo?"
+  },
+  {
+   "pregunta": "Te despiertas en un pueblo donde todos actúan como si fuera 1950 y nadie puede salir. El alcalde te ofrece ser feliz ahí para siempre si dejas de hacer preguntas. ¿Dejas de preguntar?"
+  },
+  {
+   "pregunta": "Un faro te muestra, cada noche, un barco que se hundirá mañana. Puedes salvarlo, pero el faro exigirá a cambio un recuerdo de tu madre. ¿Enciendes la luz?"
+  },
+  {
+   "pregunta": "Descubres que tu reflejo envejece por ti: tú te mantienes joven mientras tu retrato oculto se pudre con tus pecados. Un amigo quiere ver el retrato. ¿Se lo muestras?"
+  },
+  {
+   "pregunta": "Una caja misteriosa aparece en tu puerta con un botón: si lo presionas, recibirás una fortuna y un desconocido morirá. Tu familia está en quiebra. ¿Presionas el botón?"
+  },
+  {
+   "pregunta": "Un tren sin frenos va hacia cinco personas atadas a la vía. Puedes desviarlo hacia otra vía donde hay una sola persona: tu mejor amigo. ¿Desvías el tren?"
+  },
+  {
+   "pregunta": "Un anciano te entrega una llave que abre cualquier puerta, pero cada puerta que abras cerrará para siempre otra en tu vida: un trabajo, una amistad, un amor. ¿Usas la llave?"
+  }
+ ],
+ "estimacion": [
+  {
+   "pregunta": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+   "respuesta": 206,
+   "unidad": "huesos"
+  },
+  {
+   "pregunta": "¿Cuántos dientes tiene un adulto con la dentadura completa?",
+   "respuesta": 32,
+   "unidad": "dientes"
+  },
+  {
+   "pregunta": "¿A cuántos kilómetros por segundo viaja la luz en el vacío?",
+   "respuesta": 299792,
+   "unidad": "km/s"
+  },
+  {
+   "pregunta": "¿Cuántos metros mide el Everest sobre el nivel del mar?",
+   "respuesta": 8849,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿A cuántos kilómetros está la Luna de la Tierra, en promedio?",
+   "respuesta": 384400,
+   "unidad": "km"
+  },
+  {
+   "pregunta": "¿Cuántas entidades federativas tiene México?",
+   "respuesta": 32,
+   "unidad": "entidades"
+  },
+  {
+   "pregunta": "¿En qué año fue el primer Mundial de fútbol?",
+   "respuesta": 1930,
+   "unidad": ""
+  },
+  {
+   "pregunta": "¿A cuántos grados Celsius está la superficie del Sol, aproximadamente?",
+   "respuesta": 5500,
+   "unidad": "°C"
+  },
+  {
+   "pregunta": "¿Cuántos millones de años tiene la Tierra, aproximadamente?",
+   "respuesta": 4540,
+   "unidad": "millones de años"
+  },
+  {
+   "pregunta": "¿A cuántos metros por segundo viaja el sonido en el aire?",
+   "respuesta": 343,
+   "unidad": "m/s"
+  },
+  {
+   "pregunta": "¿Cuántos minutos tiene una semana?",
+   "respuesta": 10080,
+   "unidad": "minutos"
+  },
+  {
+   "pregunta": "¿Cuántos segundos tiene un día?",
+   "respuesta": 86400,
+   "unidad": "segundos"
+  },
+  {
+   "pregunta": "¿Cuántos huesos tiene un bebé al nacer, aproximadamente?",
+   "respuesta": 300,
+   "unidad": "huesos"
+  },
+  {
+   "pregunta": "¿Cuántos metros mide la Torre Eiffel con todo y antena?",
+   "respuesta": 330,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿Cuántos metros de profundidad tiene la fosa de las Marianas, aproximadamente?",
+   "respuesta": 10935,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿Cuántas veces late el corazón humano en un día, aproximadamente?",
+   "respuesta": 100000,
+   "unidad": "latidos"
+  },
+  {
+   "pregunta": "¿Cuántos litros de sangre tiene un adulto, aproximadamente?",
+   "respuesta": 5,
+   "unidad": "litros"
+  },
+  {
+   "pregunta": "¿Cuántos kilómetros mide la Gran Muralla China con todas sus ramas?",
+   "respuesta": 21196,
+   "unidad": "kilómetros"
+  },
+  {
+   "pregunta": "¿Cuántos años de antigüedad tiene la pirámide de Guiza, aproximadamente?",
+   "respuesta": 4500,
+   "unidad": "años"
+  },
+  {
+   "pregunta": "¿A cuántos kilómetros por hora puede correr un guepardo?",
+   "respuesta": 100,
+   "unidad": "km/h"
+  },
+  {
+   "pregunta": "¿Cuántos metros mide una ballena azul adulta, aproximadamente?",
+   "respuesta": 30,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿Cuántos gramos pesa el corazón humano, aproximadamente?",
+   "respuesta": 300,
+   "unidad": "gramos"
+  },
+  {
+   "pregunta": "¿Cuántos países son miembros de la ONU?",
+   "respuesta": 193,
+   "unidad": "países"
+  },
+  {
+   "pregunta": "¿Cuántas islas tiene Indonesia, aproximadamente?",
+   "respuesta": 17000,
+   "unidad": "islas"
+  },
+  {
+   "pregunta": "¿Cuántos minutos tarda la luz del Sol en llegar a la Tierra?",
+   "respuesta": 8,
+   "unidad": "minutos"
+  },
+  {
+   "pregunta": "¿Cuántos metros mide el Ángel de la Independencia con todo y columna?",
+   "respuesta": 45,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿Cuántos huesos tiene una mano humana?",
+   "respuesta": 27,
+   "unidad": "huesos"
+  },
+  {
+   "pregunta": "¿Cuál es la temperatura más baja registrada en la Tierra, en grados Celsius?",
+   "respuesta": -89,
+   "unidad": "°C"
+  },
+  {
+   "pregunta": "¿Cuántos metros de caída tiene el Salto Ángel, la cascada más alta del mundo?",
+   "respuesta": 979,
+   "unidad": "metros"
+  },
+  {
+   "pregunta": "¿Cuántos millones de habitantes tiene la Ciudad de México, aproximadamente?",
+   "respuesta": 9,
+   "unidad": "millones"
+  }
+ ],
+ "quien": [
+  {
+   "pregunta": "¿Quién de los participantes sobreviviría menos en una película de terror?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes llegaría tarde hasta a su propio funeral?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se haría amigo del monstruo en vez de huir?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes ganaría un concurso de comer tacos?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el peor presidente del país?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se quedaría dormido en una casa embrujada?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes vendería a los demás por un millón de pesos?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes tiene el historial de búsqueda más sospechoso?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el primero en unirse a una secta por accidente?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes daría el mejor discurso de boda borracho?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sobreviviría más tiempo en una isla desierta?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el villano en una película de superhéroes?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se perdería usando GPS en su propio barrio?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes adoptaría un fantasma como mascota?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes lloraría primero viendo una película romántica?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el mejor villano de telenovela?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se comería el último taco sin avisar?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes ganaría un reality de supervivencia haciendo trampa?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes tiene más probabilidades de volverse millonario por accidente?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el peor copiloto en un viaje largo?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se quedaría encerrado en su propio baño?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes daría el peor consejo amoroso con total seguridad?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sobreviviría menos en una cocina profesional?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el primero en probar comida de la calle en otro país?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes tiene la risa más contagiosa?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes se haría viral por algo vergonzoso?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el mejor líder de una banda de piratas?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes olvidaría el cumpleaños de su propia madre?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes ganaría una pelea contra un ganso?"
+  },
+  {
+   "pregunta": "¿Quién de los participantes sería el peor espía porque no sabe guardar secretos?"
+  }
+ ],
+ "relacionar": [
+  {
+   "derecha": [
+    "Béla Lugosi",
+    "Boris Karloff",
+    "Lon Chaney Jr.",
+    "Max Schreck",
+    "Fredric March"
+   ],
+   "izquierda": [
+    "Drácula",
+    "Monstruo de Frankenstein",
+    "Hombre lobo",
+    "Nosferatu",
+    "El doctor Jekyll y el señor Hyde"
+   ],
+   "pregunta": "Relaciona cada monstruo con su actor clásico"
+  },
+  {
+   "derecha": [
+    "Canberra",
+    "Ottawa",
+    "Berna",
+    "Wellington",
+    "Reikiavik"
+   ],
+   "izquierda": [
+    "Australia",
+    "Canadá",
+    "Suiza (de facto)",
+    "Nueva Zelanda",
+    "Islandia"
+   ],
+   "pregunta": "Relaciona cada país con su capital"
+  },
+  {
+   "derecha": [
+    "Juan Rulfo",
+    "Gabriel García Márquez",
+    "Miguel de Cervantes",
+    "William Shakespeare",
+    "Homero"
+   ],
+   "izquierda": [
+    "Pedro Páramo",
+    "Cien años de soledad",
+    "Don Quijote",
+    "Romeo y Julieta",
+    "La Odisea"
+   ],
+   "pregunta": "Relaciona cada obra con su autor"
+  },
+  {
+   "derecha": [
+    "Guadalajara",
+    "Mérida",
+    "Hermosillo",
+    "Tuxtla Gutiérrez",
+    "Monterrey"
+   ],
+   "izquierda": [
+    "Jalisco",
+    "Yucatán",
+    "Sonora",
+    "Chiapas",
+    "Nuevo León"
+   ],
+   "pregunta": "Relaciona cada estado mexicano con su capital"
+  },
+  {
+   "derecha": [
+    "Oro",
+    "Hierro",
+    "Estaño",
+    "Tungsteno",
+    "Sodio"
+   ],
+   "izquierda": [
+    "Au",
+    "Fe",
+    "Sn",
+    "W",
+    "Na"
+   ],
+   "pregunta": "Relaciona cada símbolo con su elemento"
+  },
+  {
+   "derecha": [
+    "Alfred Hitchcock",
+    "Steven Spielberg",
+    "James Cameron",
+    "Quentin Tarantino",
+    "Francis Ford Coppola"
+   ],
+   "izquierda": [
+    "Psicosis",
+    "Tiburón",
+    "Titanic",
+    "Pulp Fiction",
+    "El Padrino"
+   ],
+   "pregunta": "Relaciona cada película con su director"
+  },
+  {
+   "derecha": [
+    "Yucatán",
+    "Puebla",
+    "Jalisco",
+    "Guerrero",
+    "Nuevo León"
+   ],
+   "izquierda": [
+    "Cochinita pibil",
+    "Mole poblano",
+    "Birria",
+    "Pozole",
+    "Cabrito"
+   ],
+   "pregunta": "Relaciona cada platillo con su estado típico"
+  },
+  {
+   "derecha": [
+    "Atletismo",
+    "Natación",
+    "Gimnasia",
+    "Ajedrez",
+    "Tenis"
+   ],
+   "izquierda": [
+    "Usain Bolt",
+    "Michael Phelps",
+    "Simone Biles",
+    "Magnus Carlsen",
+    "Serena Williams"
+   ],
+   "pregunta": "Relaciona cada deportista con su deporte"
+  },
+  {
+   "derecha": [
+    "El más cercano al Sol",
+    "El planeta rojo",
+    "Gira casi acostado",
+    "Anillos y muchas lunas",
+    "El planeta más grande"
+   ],
+   "izquierda": [
+    "Mercurio",
+    "Marte",
+    "Urano",
+    "Saturno",
+    "Júpiter"
+   ],
+   "pregunta": "Relaciona cada planeta con su dato"
+  },
+  {
+   "derecha": [
+    "Halloween",
+    "Pesadilla en la calle Elm",
+    "Scream",
+    "Saw",
+    "Viernes 13"
+   ],
+   "izquierda": [
+    "Michael Myers",
+    "Freddy Krueger",
+    "Ghostface",
+    "Jigsaw",
+    "Jason Voorhees"
+   ],
+   "pregunta": "Relaciona cada asesino de película con su saga"
+  },
+  {
+   "derecha": [
+    "Japón",
+    "Suecia",
+    "México",
+    "Brasil",
+    "Reino Unido"
+   ],
+   "izquierda": [
+    "Yen",
+    "Corona",
+    "Peso",
+    "Real",
+    "Libra esterlina"
+   ],
+   "pregunta": "Relaciona cada moneda con su país"
+  },
+  {
+   "derecha": [
+    "Bombea la sangre",
+    "Intercambia gases",
+    "Coordina el equilibrio",
+    "Es el órgano más grande",
+    "Produce la bilis"
+   ],
+   "izquierda": [
+    "Corazón",
+    "Pulmón",
+    "Cerebelo",
+    "Piel",
+    "Hígado"
+   ],
+   "pregunta": "Relaciona cada órgano con su función"
+  },
+  {
+   "pregunta": "Relaciona cada pintor con su obra",
+   "izquierda": [
+    "Frida Kahlo",
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Diego Rivera",
+    "Vincent van Gogh"
+   ],
+   "derecha": [
+    "Las dos Fridas",
+    "La persistencia de la memoria",
+    "Guernica",
+    "Sueño de una tarde dominical en la Alameda Central",
+    "La noche estrellada"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada inventor con su invento",
+   "izquierda": [
+    "Hermanos Wright",
+    "Alexander Graham Bell",
+    "Alexander Fleming",
+    "Thomas Edison",
+    "Johannes Gutenberg"
+   ],
+   "derecha": [
+    "El avión",
+    "El teléfono",
+    "La penicilina",
+    "La bombilla práctica",
+    "La imprenta"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada país con su animal emblemático",
+   "izquierda": [
+    "México",
+    "Canadá",
+    "Australia",
+    "China",
+    "India"
+   ],
+   "derecha": [
+    "Águila real",
+    "Castor",
+    "Canguro",
+    "Panda gigante",
+    "Tigre de Bengala"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada río con su continente",
+   "izquierda": [
+    "Nilo",
+    "Amazonas",
+    "Danubio",
+    "Yangtsé",
+    "Misisipi"
+   ],
+   "derecha": [
+    "África",
+    "América del Sur",
+    "Europa",
+    "Asia",
+    "América del Norte"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada instrumento con su familia",
+   "izquierda": [
+    "Violín",
+    "Trompeta",
+    "Clarinete",
+    "Tambor",
+    "Piano"
+   ],
+   "derecha": [
+    "Cuerda",
+    "Viento metal",
+    "Viento madera",
+    "Percusión",
+    "Teclado"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada dios griego con su dominio",
+   "izquierda": [
+    "Zeus",
+    "Poseidón",
+    "Hades",
+    "Atenea",
+    "Afrodita"
+   ],
+   "derecha": [
+    "El cielo y el rayo",
+    "El mar",
+    "El inframundo",
+    "La sabiduría",
+    "El amor y la belleza"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada héroe con su ciudad",
+   "izquierda": [
+    "Batman",
+    "Superman",
+    "Spider-Man",
+    "Flash",
+    "Aquaman"
+   ],
+   "derecha": [
+    "Ciudad Gótica",
+    "Metrópolis",
+    "Nueva York",
+    "Ciudad Central",
+    "Atlantis"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada platillo con su país de origen",
+   "izquierda": [
+    "Sushi",
+    "Pizza",
+    "Croissant",
+    "Paella",
+    "Ceviche"
+   ],
+   "derecha": [
+    "Japón",
+    "Italia",
+    "Francia",
+    "España",
+    "Perú"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada estado con su fiesta famosa",
+   "izquierda": [
+    "Michoacán",
+    "Oaxaca",
+    "Veracruz",
+    "Aguascalientes",
+    "Guanajuato"
+   ],
+   "derecha": [
+    "Día de Muertos en Janitzio",
+    "La Guelaguetza",
+    "El Carnaval",
+    "La Feria de San Marcos",
+    "Festival Internacional Cervantino"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada planeta con una de sus lunas",
+   "izquierda": [
+    "Tierra",
+    "Marte",
+    "Júpiter",
+    "Saturno",
+    "Neptuno"
+   ],
+   "derecha": [
+    "La Luna",
+    "Fobos",
+    "Europa",
+    "Titán",
+    "Tritón"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada mezcla con el color que resulta",
+   "izquierda": [
+    "Rojo + azul",
+    "Azul + amarillo",
+    "Rojo + blanco",
+    "Negro + blanco",
+    "Rojo + amarillo"
+   ],
+   "derecha": [
+    "Morado",
+    "Verde",
+    "Rosa",
+    "Gris",
+    "Naranja"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada escritor mexicano con su obra",
+   "izquierda": [
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Sor Juana Inés de la Cruz",
+    "Carlos Fuentes",
+    "Laura Esquivel"
+   ],
+   "derecha": [
+    "Pedro Páramo",
+    "El laberinto de la soledad",
+    "Primero sueño",
+    "La región más transparente",
+    "Como agua para chocolate"
+   ]
+  },
+  {
+   "pregunta": "Relaciona cada profesión con su herramienta",
+   "izquierda": [
+    "Cirujano",
+    "Carpintero",
+    "Bombero",
+    "Astrónomo",
+    "Pintor"
+   ],
+   "derecha": [
+    "Bisturí",
+    "Serrucho",
+    "Manguera",
+    "Telescopio",
+    "Pincel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+:root{
+  --fondo:#1d1738; --panel:#2a2148; --panel2:#372b5e; --texto:#fff8ff;
+  --tenue:#cfc2ee; --acento:#ffd166; --verde:#2ecc71; --rojo:#e74c3c;
+  --a:#e74c3c; --b:#3498db; --c:#f1c40f; --d:#2ecc71;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:radial-gradient(1000px 600px at 50% -10%,#57449b,var(--fondo));color:var(--texto);
+  min-height:100dvh}
+#app{max-width:1200px;margin:0 auto;padding:20px}
+h1{font-size:clamp(28px,5vw,52px);margin:.2em 0;text-align:center}
+h2{text-align:center;color:var(--tenue);font-weight:600}
+.panel{background:var(--panel);border:1px solid #3d2f66;border-radius:18px;padding:22px;margin:16px auto;max-width:760px}
+label{display:block;margin:14px 0 6px;color:var(--tenue);font-weight:600}
+input,select{width:100%;padding:14px;border-radius:12px;border:1px solid #4a3a7d;
+  background:#171126;color:var(--texto);font-size:18px}
+button{cursor:pointer;border:0;border-radius:14px;padding:16px 22px;font-size:19px;
+  font-weight:800;background:var(--acento);color:#241a00;width:100%;margin-top:18px}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.secundario{background:var(--panel2);color:var(--texto)}
+.codigo{font-size:clamp(44px,9vw,84px);letter-spacing:.18em;text-align:center;font-weight:900;color:var(--acento)}
+.qrs{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;text-align:center}
+.qrs img{background:#fff;border-radius:14px;padding:8px;max-width:72vw;height:auto}
+.qrs figcaption{color:var(--tenue);margin-top:8px;font-weight:700}
+.jugadores{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px;margin:18px 0}
+.tarjeta{background:var(--panel2);border-radius:16px;padding:16px 10px;text-align:center;position:relative}
+.tarjeta .emoji{font-size:52px;line-height:1.1}
+.tarjeta .nombre{font-weight:800;word-break:break-word}
+.tarjeta .puntos{color:var(--acento);font-weight:800}
+.tarjeta.desconectado{opacity:.45}
+.tarjeta .corona{position:absolute;top:6px;right:10px;font-size:20px}
+.tarjeta .listo{color:var(--verde);font-weight:800}
+.avatares{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;margin-top:8px}
+.avatar{background:var(--panel2);border:3px solid transparent;border-radius:14px;padding:10px 4px;
+  text-align:center;color:var(--texto);font-size:13px;font-weight:700;margin:0;width:auto}
+.avatar .emoji{display:block;font-size:38px}
+.avatar.elegido{border-color:var(--acento)}
+.avatar.tomado{opacity:.32;filter:grayscale(1);cursor:not-allowed}
+.pregunta{font-size:clamp(26px,4.5vw,44px);font-weight:900;text-align:center;line-height:1.25;margin:18px 0}
+.categoria{text-align:center;color:var(--tenue);font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.opciones{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.opcion{border-radius:16px;padding:22px;font-size:clamp(19px,3vw,28px);font-weight:800;color:#fff;
+  display:flex;gap:14px;align-items:center;text-align:left;margin:0}
+.opcion .letra{background:rgba(0,0,0,.28);border-radius:10px;padding:4px 12px}
+.opcion:nth-child(1){background:var(--a)} .opcion:nth-child(2){background:var(--b)}
+.opcion:nth-child(3){background:#b7950b} .opcion:nth-child(4){background:#1e8449}
+.opcion.correcta{outline:6px solid #fff;transform:scale(1.02)}
+.opcion.apagada{opacity:.35}
+button.opcion:active{transform:scale(.98)}
+.temporizador{height:14px;background:#171126;border-radius:99px;overflow:hidden;margin:14px 0}
+.temporizador>div{height:100%;background:var(--acento);transition:width .2s linear}
+.posiciones{max-width:720px;margin:0 auto}
+.fila{display:flex;align-items:center;gap:14px;background:var(--panel2);border-radius:14px;
+  padding:12px 18px;margin:10px 0;font-size:clamp(18px,3vw,26px)}
+.fila .lugar{font-weight:900;color:var(--acento);width:2em;text-align:center}
+.fila .emoji{font-size:36px}.fila .nombre{flex:1;font-weight:800}
+.fila .suma{color:var(--verde);font-weight:800}
+.podio{display:flex;align-items:flex-end;justify-content:center;gap:16px;margin:30px 0 10px}
+.puesto{text-align:center;background:var(--panel2);border-radius:16px 16px 0 0;padding:18px 22px;min-width:130px}
+.puesto .emoji{font-size:64px}.puesto .nombre{font-weight:900;font-size:22px}
+.puesto.uno{padding-bottom:70px;background:#5a4300}.puesto.dos{padding-bottom:40px}.puesto.tres{padding-bottom:18px}
+.espera{text-align:center;color:var(--tenue);font-size:20px;margin:24px 0}
+#aviso{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);
+  background:#000d;color:#fff;padding:14px 20px;border-radius:12px;font-weight:700;
+  transition:transform .25s;max-width:92vw;text-align:center;z-index:9}
+#aviso.visible{transform:translateX(-50%)}
+@media(max-width:640px){.opciones{grid-template-columns:1fr}.puesto{min-width:96px;padding-left:10px;padding-right:10px}}
+.tipos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.tipos label{display:flex;gap:10px;align-items:center;background:var(--panel2);
+  border-radius:12px;padding:12px;margin:0;color:var(--texto);cursor:pointer}
+.tipos input{width:auto;transform:scale(1.4)}
+.columnas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.columna h3{text-align:center;color:var(--tenue)}
+.pieza{display:block;width:100%;text-align:left;background:var(--panel2);color:var(--texto);
+  border:3px solid transparent;border-radius:14px;padding:16px;margin:10px 0;font-size:19px;font-weight:700}
+.pieza.activa{border-color:var(--acento)}
+.pieza.emparejada{border-color:var(--verde)}
+.pieza .marca{float:right;color:var(--acento);font-weight:900}
+.si-no{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.si-no button{font-size:30px;padding:30px 10px;margin:0}
+.si-no .si{background:var(--verde);color:#062b16}
+.si-no .no{background:var(--rojo);color:#fff}
+.prediccion{display:flex;align-items:center;gap:12px;background:var(--panel2);
+  border-radius:14px;padding:12px 16px;margin:10px 0}
+.prediccion .nombre{flex:1;font-weight:800}
+.prediccion button{width:auto;margin:0;padding:10px 18px;font-size:16px;background:#171126;color:var(--tenue)}
+.prediccion button.marcado-si{background:var(--verde);color:#062b16}
+.prediccion button.marcado-no{background:var(--rojo);color:#fff}
+.voto-barra{height:16px;background:#171126;border-radius:99px;overflow:hidden;flex:1}
+.voto-barra>div{height:100%;background:var(--acento)}
+.respuesta-grande{font-size:clamp(40px,8vw,72px);font-weight:900;text-align:center;color:var(--acento)}
+.vidas{font-size:15px;letter-spacing:2px}
+.tarjeta.fantasma{opacity:.88}
+.objetos{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:22px 0}
+.objeto{background:var(--panel2);border:3px solid transparent;border-radius:16px;
+  padding:16px 20px;font-size:52px;color:var(--texto);width:auto;margin:0;position:relative}
+.objeto small{display:block;font-size:13px;font-weight:800;color:var(--tenue)}
+.objeto.tomada{opacity:.4;filter:grayscale(1)}
+.objeto.venenosa{border-color:var(--rojo);background:#4a1420}
+.objeto.segura{border-color:var(--verde)}
+.objeto.coctel{padding:8px 8px 12px}
+.objeto.coctel .coctel-marco{position:relative;display:block}
+.objeto.coctel .coctel-foto{width:clamp(118px,15vw,176px);aspect-ratio:1;object-fit:cover;
+  display:block;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,.45);
+  transition:transform .18s ease}
+button.objeto.coctel:hover .coctel-foto{transform:translateY(-4px) scale(1.03)}
+.objeto.coctel .coctel-chile{position:absolute;top:6px;right:6px;font-size:34px;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.8))}
+.objeto.coctel .coctel-nombre{font-size:15px;color:var(--texto);margin-top:4px}
+.objeto.coctel .coctel-picante{color:#ff8fa3}
+.objeto .dueno{position:absolute;top:-12px;right:-8px;font-size:26px}
+.teclado{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:420px;margin:18px auto}
+.teclado button{font-size:28px;padding:16px 0;margin:0}
+.numero-telefono{font-size:clamp(38px,7vw,64px);font-weight:900;letter-spacing:8px}
+.progreso-llamada{font-size:30px;letter-spacing:6px}
+.avatar-img{object-fit:contain;display:block;margin:0 auto;
+  animation:flotar-criatura 3.2s ease-in-out infinite}
+@keyframes flotar-criatura{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.tarjeta:nth-child(2n) .avatar-img{animation-delay:.7s}
+.tarjeta:nth-child(3n) .avatar-img{animation-delay:1.3s}
+.avatar .avatar-img{animation:none}
+.avatar-img.grande{width:92px;height:92px}
+.avatar-img.mini{width:46px;height:46px}
+.avatar .avatar-img{width:68px;height:68px}
+.puesto .avatar-img{width:120px;height:120px}
+
+/* Animaciones de revelación y celebración */
+@keyframes pop{0%{transform:scale(.85)}55%{transform:scale(1.09)}100%{transform:scale(1.02)}}
+@keyframes sacudida{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}40%{transform:translateX(9px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+@keyframes entrar{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes subir{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:translateY(0)}}
+@keyframes brillo{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.0)}50%{box-shadow:0 0 34px 6px rgba(46,204,113,.75)}}
+@keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes caer{0%{transform:translateY(-10vh) rotate(0)}100%{transform:translateY(105vh) rotate(720deg)}}
+.pregunta{animation:entrar .45s ease both}
+.opcion{animation:entrar .4s ease both}
+.opcion:nth-child(2){animation-delay:.07s}.opcion:nth-child(3){animation-delay:.14s}.opcion:nth-child(4){animation-delay:.21s}
+.opcion.correcta{animation:pop .6s ease both,brillo 1.1s ease .2s 2}
+.opcion.apagada{animation:none;transition:opacity .5s}
+.tarjeta{animation:entrar .4s ease both}
+.tarjeta:nth-child(2){animation-delay:.05s}.tarjeta:nth-child(3){animation-delay:.1s}
+.tarjeta:nth-child(4){animation-delay:.15s}.tarjeta:nth-child(5){animation-delay:.2s}
+.fila{animation:entrar .4s ease both}
+.fila:nth-child(2){animation-delay:.06s}.fila:nth-child(3){animation-delay:.12s}
+.fila:nth-child(4){animation-delay:.18s}.fila:nth-child(5){animation-delay:.24s}
+.puesto{animation:subir .8s cubic-bezier(.2,1.4,.4,1) both}
+.puesto.dos{animation-delay:.25s}.puesto.uno{animation-delay:.55s}.puesto.tres{animation-delay:.1s}
+.respuesta-grande{animation:pop .6s ease both}
+.objeto.venenosa{animation:sacudida .55s ease both}
+.objeto.segura{animation:pop .55s ease both}
+.numero-telefono{animation:latido 1.2s ease infinite}
+.confeti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+.confeti span{position:absolute;top:-4vh;width:11px;height:16px;border-radius:3px;animation:caer linear both}
+#btn-sonido{position:fixed;top:12px;right:12px;z-index:60;width:auto;margin:0;
+  padding:9px 14px;font-size:20px;border-radius:999px;background:var(--panel2);color:var(--texto)}
+
+/* Criaturita en modo fantasma: resplandor espectral y flotación */
+.avatar-img.espectro {
+  filter: drop-shadow(0 0 10px rgba(150, 220, 255, .8));
+  animation: flotar-espectro 2.6s ease-in-out infinite;
+}
+@keyframes flotar-espectro {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Fondos configurables de la pantalla central */
+#fondo-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#app{position:relative;z-index:1}
+body[data-fondo="nubes"]{background:linear-gradient(180deg,#2b2a63 0%,#4a3a7d 55%,#6b4a8f 100%)}
+body[data-fondo="burbujas"]{background:radial-gradient(900px 700px at 50% 115%,#14586e,#1a2450 72%)}
+body[data-fondo="estrellas"]{background:linear-gradient(180deg,#171440 0%,#2a2160 60%,#453078 100%)}
+body[data-fondo="arcoiris"]{background:linear-gradient(180deg,#26306e 0%,#4a3a7d 60%,#7a4a7d 100%)}
+body[data-fondo="confeti"]{background:radial-gradient(1000px 650px at 50% -10%,#6b3a7d,#241a4a 72%)}
+body[data-fondo="pradera"]{background:
+  radial-gradient(700px 380px at 50% 112%,rgba(110,220,150,.35),transparent 70%),
+  linear-gradient(180deg,#2a3a7d 0%,#3d4a7d 55%,#1e4a3a 100%)}
+body[data-fondo="cielo"]{background:
+  radial-gradient(260px 260px at 82% 16%,#ffeec2 0 52px,rgba(255,238,194,.28) 56px,transparent 140px),
+  linear-gradient(180deg,#2a4a8f 0%,#5a5a9f 62%,#8f5a8f 100%)}
+body[data-fondo="dulce"]{background:
+  radial-gradient(600px 420px at 16% 100%,rgba(255,150,200,.28),transparent 70%),
+  radial-gradient(600px 420px at 86% 100%,rgba(130,220,255,.24),transparent 70%),
+  linear-gradient(180deg,#3a2a63,#4a2a63 70%,#2a1a4a)}
+body[data-fondo="bosque"]{background:
+  radial-gradient(500px 300px at 50% 0%,rgba(140,255,190,.20),transparent 70%),
+  linear-gradient(180deg,#123a2e 0%,#1c4a3a 58%,#0d2b22 100%)}
+body[data-fondo="clasico"]{background:radial-gradient(1000px 600px at 50% -10%,#57449b,var(--fondo))}
+
+/* Ventana emergente del minijuego: letras grandes, muy corta */
+.popup-eliminacion{position:fixed;inset:0;z-index:60;display:flex;align-items:center;
+  justify-content:center;background:rgba(10,6,24,.72);padding:20px;cursor:pointer;
+  animation:popup-entra .25s ease-out}
+@keyframes popup-entra{from{opacity:0}to{opacity:1}}
+.popup-caja{background:var(--panel,#241a3f);border:3px solid var(--acento,#f39c12);
+  border-radius:24px;padding:34px 40px;text-align:center;max-width:640px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.popup-caja h1{font-size:clamp(34px,7vw,56px);margin:0 0 14px;line-height:1.1}
+.popup-caja p{font-size:clamp(22px,4.5vw,32px);margin:8px 0;line-height:1.25}
+.popup-caja small{display:block;margin-top:18px;color:var(--tenue,#b8aed6);font-size:15px}
+.puntos.negativo{color:#ff8fa3}
+
+/* Ruleta de los condenados */
+.ruleta-marco{position:relative;width:min(88vw,460px);margin:18px auto}
+.ruleta-puntero{position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+  font-size:40px;color:var(--acento,#f39c12);z-index:2;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+svg.ruleta{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 30px rgba(0,0,0,.45))}
+svg.ruleta.girando{animation:ruleta-gira 5.6s cubic-bezier(.12,.8,.08,1) forwards}
+@keyframes ruleta-gira{from{transform:rotate(0deg)}to{transform:rotate(var(--giro-final,1800deg))}}
+.ruleta-nombre{fill:#fff;font-size:15px;font-weight:700;
+  paint-order:stroke;stroke:rgba(0,0,0,.45);stroke-width:3px}
+.ruleta-centro{font-size:26px}
+
+/* ===== Escena TV: pergamino grande, letrero y criaturitas al frente ===== */
+.escena-tv{position:relative;max-width:1180px;margin:0 auto}
+.pergamino{background:
+  radial-gradient(600px 300px at 20% 0%,rgba(255,255,255,.55),transparent 60%),
+  linear-gradient(165deg,#fdf3d8 0%,#f7e3b8 55%,#eecf9a 100%);
+  color:#3a2410;border-radius:26px 34px 24px 38px;padding:34px 44px 40px;
+  box-shadow:0 26px 60px rgba(0,0,0,.5),inset 0 0 60px rgba(160,110,40,.25);
+  transform:rotate(-.4deg)}
+.pergamino .categoria{color:#8a5a20}
+.pergamino .pregunta{font-size:clamp(34px,5.2vw,64px);color:#2e1a08;margin:14px 0 26px}
+.pergamino .opciones{gap:20px}
+.pergamino .opcion{font-size:clamp(24px,3.4vw,40px);padding:26px 28px;border-radius:20px;
+  box-shadow:0 10px 24px rgba(60,30,0,.35)}
+.pergamino .opcion .letra{font-size:1.05em;padding:6px 16px}
+.pergamino .pieza{background:rgba(255,255,255,.55);color:#3a2410;font-size:clamp(20px,2.6vw,30px)}
+.pergamino .columna h3{color:#8a5a20}
+.pergamino .espera-pergamino{text-align:center;font-size:clamp(22px,3vw,34px);font-weight:700;color:#6b4214}
+.pergamino .instrucciones{background:rgba(255,255,255,.5);color:#3a2410}
+.pergamino .respuesta-grande{color:#b3540e}
+.pergamino .fila{background:rgba(255,255,255,.55);color:#3a2410}
+.letrero-trivia{position:absolute;right:-8px;bottom:-26px;transform:rotate(-4deg);
+  background:linear-gradient(180deg,#ff9a3d,#e86a17);color:#3a1503;font-weight:900;
+  font-size:clamp(26px,4vw,46px);padding:12px 30px;border-radius:14px;
+  box-shadow:0 14px 30px rgba(0,0,0,.45);letter-spacing:.06em;z-index:2}
+.tira-jugadores{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;
+  margin:52px auto 6px;max-width:1180px}
+.actor{text-align:center;min-width:104px;animation:entrar .45s ease both}
+.actor .avatar-img.grande,.actor .avatar-sprite.grande{width:104px;height:104px}
+.actor-nombre{font-weight:900;font-size:19px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.actor-puntos{color:var(--acento);font-weight:800}
+.actor .listo{color:var(--verde);font-weight:900}
+.actor.desconectado{opacity:.45}
+.contador-respuestas{text-align:center;color:var(--tenue);font-weight:800;font-size:20px}
+
+/* Suspenso de 3 s y revelación */
+.suspenso-texto{text-align:center;font-size:clamp(26px,4vw,44px);font-weight:900;
+  margin-top:22px;animation:latido .7s ease infinite}
+.opcion.suspenso-opcion{animation:latido .8s ease infinite;filter:saturate(.75)}
+.opcion.elegida{outline:5px dashed #fff;outline-offset:3px}
+.opcion.correcta{animation:pop .65s ease both,brillo 1.1s ease .25s 3;z-index:1}
+.opcion.apagada{opacity:.22;filter:grayscale(.8);transform:scale(.96);
+  transition:opacity .7s,transform .7s,filter .7s}
+.opcion .paloma{margin-left:auto;font-size:1.3em}
+.pieza.correcta-pieza{outline:4px solid var(--verde)}
+.pergamino.en-suspenso{animation:latido .8s ease infinite}
+
+/* ===== Posiciones parciales: escena colgante ===== */
+.escena-posiciones{position:relative;max-width:1120px;margin:26px auto 0;
+  background:linear-gradient(180deg,rgba(16,42,66,.55),rgba(10,26,44,.25) 70%,transparent);
+  border-radius:24px;padding:0 18px 8px;overflow:hidden}
+.viga{height:20px;border-radius:8px;margin:14px -18px 0;
+  background:linear-gradient(180deg,#8a5a33,#5f3a1c);box-shadow:0 8px 18px rgba(0,0,0,.45)}
+.letrero-posiciones{position:absolute;top:38px;right:22px;transform:rotate(5deg);
+  background:linear-gradient(180deg,#c98d54,#a66a35);color:#fff8ec;font-weight:900;
+  font-size:clamp(22px,3.4vw,38px);padding:10px 24px;border-radius:10px;
+  box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.colgantes{display:flex;justify-content:center;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.colgante{text-align:center;width:118px;padding-top:var(--caida,26px);
+  animation:balanceo 4.6s ease-in-out infinite;transform-origin:50% 0}
+@keyframes balanceo{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+.colgante .cuerda{width:4px;height:calc(var(--caida,26px) + 8px);margin:-8px auto 0;
+  background:repeating-linear-gradient(180deg,#d8b98a 0 6px,#b08d57 6px 12px);border-radius:2px}
+.puesto-escena{font-weight:900;font-size:26px;color:var(--acento);
+  text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.colgante .avatar-img.grande,.colgante .avatar-sprite.grande{width:96px;height:96px}
+.nombre-escena{font-weight:900;font-size:17px;word-break:break-word;
+  text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.puntos-escena{font-weight:900;font-size:20px;color:#ffe9a8;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.puntos-escena .suma{color:var(--verde);font-size:16px}
+.suelo-escena{height:26px;margin:10px -18px 0;
+  background:radial-gradient(500px 40px at 50% 100%,rgba(255,140,60,.35),transparent 70%)}
+@media(max-width:640px){
+  .pergamino{padding:24px 18px 30px}
+  .actor{min-width:78px}.actor .avatar-img.grande,.actor .avatar-sprite.grande{width:76px;height:76px}
+  .colgante{width:86px}.colgante .avatar-img.grande,.colgante .avatar-sprite.grande{width:72px;height:72px}
+}
+
+/* Avatares 3D animados: sprite de 2 cuadros, parpadea y flota */
+.avatar-sprite{display:block;margin:0 auto;background-size:100% 200%;
+  background-position:0 0;background-repeat:no-repeat;
+  animation:parpadeo 4.4s steps(1) infinite,flotar-criatura 3.2s ease-in-out infinite}
+@keyframes parpadeo{
+  0%,88%,100%{background-position:0 0}
+  90%,96%{background-position:0 100%}
+}
+.avatar-sprite.grande{width:104px;height:104px}
+.avatar-sprite.mini{width:52px;height:52px}
+.avatar .avatar-sprite{width:76px;height:76px}
+.puesto .avatar-sprite{width:132px;height:132px}
+
+/* ===== Logo Partryvia y espera ===== */
+.logo-partryvia{display:block;width:min(520px,92vw);margin:10px auto 4px;
+  filter:drop-shadow(0 14px 28px rgba(0,0,0,.45));animation:flotar-criatura 3.6s ease-in-out infinite}
+.logo-partryvia.logo-tv{width:min(640px,80vw)}
+
+/* ===== Barra de tiempo con reloj de arena ===== */
+.tiempo{display:flex;align-items:center;gap:12px;max-width:900px;margin:12px auto}
+.reloj-arena{font-size:34px;line-height:1;animation:girar-arena 2.4s ease-in-out infinite}
+@keyframes girar-arena{0%,40%{transform:rotate(0)}55%,90%{transform:rotate(180deg)}100%{transform:rotate(360deg)}}
+.tiempo .temporizador{flex:1;height:30px;margin:0;position:relative;background:rgba(10,6,24,.55);
+  border:2px solid rgba(255,248,236,.35)}
+.tiempo .temporizador>div{height:100%;background:linear-gradient(90deg,#ffb35c,var(--acento));
+  border-radius:99px;transition:width .2s linear}
+.tiempo .temporizador>div.urgente{background:linear-gradient(90deg,#e74c3c,#ff8fa3)}
+.tiempo-texto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:16px;color:#fff8ec;text-shadow:0 1px 6px rgba(0,0,0,.75);pointer-events:none}
+
+/* ===== Móvil limpio ===== */
+.encabezado-jugador{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 14px}
+.encabezado-jugador .avatar-sprite.mini,.encabezado-jugador .avatar-img.mini{width:64px;height:64px;margin:0}
+.mi-nombre{font-weight:900;font-size:26px;line-height:1.1}
+.mis-puntos{color:var(--acento);font-weight:900;font-size:20px}
+.movil .pregunta-telefono{background:linear-gradient(165deg,#fdf3d8,#f3dfae);color:#2e1a08;
+  border-radius:22px;padding:26px 22px;font-size:clamp(24px,6vw,34px);margin:16px auto;
+  box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.movil .opciones{grid-template-columns:1fr;gap:14px;max-width:640px;margin:18px auto}
+.movil .opcion{background:rgba(16,10,34,.88);border:3px solid #f3dfae;border-radius:18px;
+  justify-content:center;text-align:center;font-size:clamp(21px,5.4vw,29px);padding:22px 18px;
+  position:relative;box-shadow:0 10px 22px rgba(0,0,0,.35)}
+.movil .opcion .letra{position:absolute;left:14px;background:rgba(255,248,236,.16);color:#f3dfae}
+.movil .opcion.elegida{outline:none;border-color:#fff;box-shadow:0 0 0 3px var(--acento),0 12px 26px rgba(0,0,0,.45)}
+.movil .opcion.elegida::before{content:'ELEGISTE';position:absolute;top:-14px;left:50%;
+  transform:translateX(-50%);background:#fff8ec;color:#2e1a08;font-size:13px;font-weight:900;
+  letter-spacing:.14em;padding:3px 14px;border-radius:8px}
+.movil .opcion.correcta{border-color:var(--verde);background:rgba(18,64,38,.92)}
+.movil .opcion.apagada{opacity:.28}
+.movil .espera{font-size:18px}
+.movil .categoria{display:none}
+
+/* Fondo distinto para minijuegos */
+body[data-fase="minijuego"]{background:
+  radial-gradient(800px 500px at 50% -10%,rgba(255,90,90,.28),transparent 65%),
+  radial-gradient(900px 700px at 50% 115%,rgba(20,160,150,.35),transparent 70%),
+  linear-gradient(180deg,#0d2b33,#12203a 60%,#1d1738)}
+body[data-fase="minijuego"] #fondo-canvas{opacity:.12}
+
+/* ===== Posiciones: gráfica de barras ===== */
+/* Las columnas se encogen para que quepan los 10 jugadores sin scroll
+   horizontal, tanto en TV como en el teléfono. */
+.grafica-posiciones{display:flex;justify-content:center;align-items:flex-end;
+  gap:clamp(4px,1.2vw,14px);flex-wrap:nowrap;padding:26px 6px 0;
+  max-width:1120px;margin:0 auto}
+.columna-posicion{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+  min-width:0;flex:1 1 0;max-width:140px}
+.nombre-grafica{font-weight:900;font-size:clamp(11px,1.6vw,18px);text-align:center;
+  overflow-wrap:anywhere;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.65)}
+.puntos-grafica{font-weight:900;font-size:clamp(12px,1.9vw,21px);color:#ffe9a8;
+  white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.65)}
+.puntos-grafica .suma{color:var(--verde);font-size:.76em}
+.columna-posicion .avatar-sprite.grande,.columna-posicion .avatar-img.grande{
+  width:min(92px,100%);height:auto;aspect-ratio:1}
+.barra-posicion{width:100%;max-width:118px;height:var(--altura,80px);margin-top:6px;
+  border-radius:16px 16px 0 0;box-shadow:inset 0 10px 18px rgba(255,255,255,.35),0 14px 28px rgba(0,0,0,.4);
+  transform-origin:50% 100%;animation:crecer-barra 1.1s cubic-bezier(.2,1.2,.3,1) both}
+.barra-posicion.negativa{background:linear-gradient(180deg,#e74c3c,#922b21)!important}
+@keyframes crecer-barra{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media(max-width:640px){
+  .grafica-posiciones{padding-top:18px}
+  .barra-posicion{border-radius:10px 10px 0 0}
+}
+
+/* ===== Ajuste a pantalla (alto y ancho) ===== */
+#app{padding:14px 16px 24px}
+.logo-partryvia{max-height:26vh;object-fit:contain}
+.central .logo-partryvia.logo-tv{width:min(560px,72vw);max-height:24vh}
+.central .codigo{font-size:clamp(38px,7vh,72px);line-height:1.05}
+.central .qrs{margin:4px 0}
+.central .qrs img{max-height:42vh;width:auto;max-width:80vw}
+.central .qrs figcaption{margin-top:4px}
+.central .jugadores{margin:10px 0}
+.panel{width:min(680px,100%)}
+@media(max-width:640px){
+  #app{padding:10px 12px 20px}
+  .logo-partryvia{width:min(430px,96vw);max-height:22vh}
+  .panel{padding:18px 16px}
+  .avatares{grid-template-columns:repeat(4,1fr)}
+  .avatar .avatar-sprite{width:58px;height:58px}
+  h1{font-size:clamp(26px,7vw,40px)}
+}
+
+/* Estrella discreta de anfitrión */
+.estrella-anfitrion{color:var(--acento);font-size:.72em;vertical-align:.18em}
+.tarjeta .corona{color:var(--acento);font-size:17px}
+
+/* Pausa */
+.banner-pausa{text-align:center;font-weight:900;font-size:20px;color:#ffe9a8;
+  background:rgba(10,6,24,.55);border:2px solid var(--acento);border-radius:14px;
+  padding:10px 16px;max-width:640px;margin:10px auto}
+
+/* Barras: crecen (o bajan) desde la altura anterior, avatar encima */
+.barra-posicion{animation:crecer-barra 1.5s cubic-bezier(.25,1.1,.3,1) both}
+@keyframes crecer-barra{from{height:var(--desde,36px)}to{height:var(--altura,80px)}}
+
+/* Pantalla principal y QR: sin scroll, todo cabe */
+#app.central,#app.principal{height:100dvh;overflow:hidden;display:flex;flex-direction:column;
+  justify-content:center}
+.central .qrs img{max-height:33.6vh} /* QR al 80% */
+.central .logo-partryvia.logo-tv{max-height:20vh}
+.central .jugadores{max-height:26vh;overflow:hidden}
+.central .tarjeta{padding:10px 8px}
+.central .tarjeta .avatar-sprite.grande{width:76px;height:76px}
+
+/* Crear sala: pestañas, todo cabe sin scroll */
+#app.crear{height:100dvh;overflow:hidden;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;padding:10px 16px}
+#app.crear .logo-partryvia{max-height:17vh;margin:0 auto 2px}
+#app.crear h2{margin:4px 0 10px;font-size:clamp(17px,2.6vh,24px)}
+.panel-crear{width:min(680px,100%);padding:16px 20px}
+.pestanas{display:flex;gap:8px;margin-bottom:14px}
+.pestana{flex:1;width:auto;margin:0;padding:11px 6px;font-size:16px;
+  background:rgba(255,255,255,.08);border:2px solid transparent;box-shadow:none}
+.pestana.activa{background:var(--acento);color:#241145;border-color:#fff3}
+.hoja{display:none}
+.hoja.activa{display:block}
+.panel-crear label{margin:10px 0 5px}
+.panel-crear input,.panel-crear select{padding:11px 14px}
+.boton-crear{margin-top:16px}
+
+/* Selector de avatar sin nombres */
+.avatar .tomado-por{display:block;font-size:12px;opacity:.75;margin-top:2px}
+
+/* Elegir avatar: cabe en pantalla, sin desbordar */
+#app.unirse{height:100dvh;overflow:hidden;display:flex;flex-direction:column;
+  align-items:center;padding:8px 14px}
+#app.unirse .logo-partryvia{max-height:15vh;margin:0 auto 2px}
+#app.unirse .panel{flex:1;min-height:0;width:min(720px,100%);display:flex;
+  flex-direction:column;padding:14px 18px}
+#app.unirse label{margin:8px 0 4px}
+#app.unirse input{padding:10px 14px}
+#app.unirse .avatares{flex:1;min-height:0;overflow-y:auto;display:grid;
+  grid-template-columns:repeat(6,1fr);gap:8px;align-content:start;padding:2px}
+#app.unirse .avatar{padding:8px 2px}
+#app.unirse .avatar .avatar-sprite{width:64px;height:64px}
+#app.unirse #boton-unirse{margin-top:12px}
+@media(max-width:640px){
+  #app.unirse .avatares{grid-template-columns:repeat(5,1fr)}
+  #app.unirse .avatar .avatar-sprite{width:54px;height:54px}
+}
+
+/* Lobby solo móvil: cabe en pantalla sin desbordar */
+#app.lobby-movil{height:100dvh;overflow:hidden;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;padding:10px 16px;text-align:center}
+#app.lobby-movil .logo-partryvia{max-height:18vh;margin:0 auto}
+#app.lobby-movil h1{font-size:clamp(26px,5vh,42px);margin:6px 0 0}
+#app.lobby-movil .codigo{font-size:clamp(40px,9vh,76px);line-height:1.1}
+#app.lobby-movil .espera{margin:6px 0}
+#app.lobby-movil .jugadores{margin:10px 0;max-height:30vh;overflow:hidden}
+#app.lobby-movil .tarjeta{padding:10px 12px}
+#app.lobby-movil .tarjeta .avatar-sprite.grande{width:72px;height:72px}
+#app.lobby-movil button{margin-top:10px}
+
+/* Jugadores en horizontal, segunda línea si no caben */
+.jugadores{display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;
+  gap:12px;width:100%}
+#app.lobby-movil .jugadores{flex-direction:row;max-height:none;overflow:visible}
+#app.lobby-movil .tarjeta{flex:0 0 118px}
+.central .jugadores{flex-direction:row}
+
+/* Mi resultado en el móvil */
+.mi-resultado{text-align:center;margin:14px auto;max-width:420px;
+  background:rgba(10,6,24,.5);border:2px solid var(--acento);border-radius:18px;padding:14px}
+.mi-resultado span{display:block;font-size:44px;font-weight:900;color:var(--acento)}
+.mi-resultado small{opacity:.85;font-size:16px}
+.parejas-correctas{max-width:520px;margin:10px auto;text-align:left;
+  background:rgba(10,6,24,.45);border-radius:14px;padding:12px 18px;line-height:1.7}
+/* Posiciones con muchos jugadores: todo encoge para caber */
+.grafica-posiciones{max-width:100%}
+.columna-grafica{min-width:0;flex:1 1 0}
+.nombre-grafica{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+@media(max-width:900px){
+  .columna-grafica .avatar-sprite{width:52px;height:52px}
+  .nombre-grafica{font-size:13px}
+  .puntos-grafica{font-size:13px}
+}
+
+/* Flotar solo en selector y posiciones; en lo demás solo parpadea */
+.avatar-sprite{animation:parpadeo 4.4s steps(1) infinite}
+.avatares .avatar-sprite,.columna-grafica .avatar-sprite{
+  animation:parpadeo 4.4s steps(1) infinite,flotar-criatura 3.2s ease-in-out infinite}
+/* Avatares más grandes */
+.avatar-sprite.grande{width:128px;height:128px}
+.avatar-sprite.mini{width:64px;height:64px}
+.avatar .avatar-sprite{width:92px;height:92px}
+#app.unirse .avatar .avatar-sprite{width:80px;height:80px}
+@media(max-width:640px){#app.unirse .avatar .avatar-sprite{width:66px;height:66px}}
+#app.lobby-movil .tarjeta .avatar-sprite.grande{width:96px;height:96px}
+#app.lobby-movil .tarjeta{flex-basis:140px}
+.central .tarjeta .avatar-sprite.grande{width:104px;height:104px}
+.encabezado-jugador .avatar-sprite.mini{width:76px;height:76px}
+.columna-grafica .avatar-sprite{width:96px;height:96px}
+@media(max-width:900px){.columna-grafica .avatar-sprite{width:64px;height:64px}}
+.puesto .avatar-sprite{width:156px;height:156px}
+
+/* Código de salvación y observa */
+.codigos-salvacion{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:14px 0}
+.codigos-salvacion span{font-size:clamp(28px,6vw,54px);font-weight:900;letter-spacing:3px;
+  background:rgba(10,6,24,.55);border:3px solid var(--acento);border-radius:16px;padding:10px 22px}
+.codigos-salvacion span.usado{opacity:.35;border-color:#888;text-decoration:line-through}
+.codigo-form{display:flex;gap:10px;justify-content:center;margin:16px auto;max-width:520px}
+.codigo-form input{flex:1;font-size:28px;text-align:center;letter-spacing:6px;
+  border-radius:14px;border:3px solid var(--acento);padding:12px;background:#fff;color:#222}
+.espera.observa{font-size:22px}
+.movil .opcion.correcta{justify-content:center}
+.movil .opcion.correcta .letra{position:static;margin-right:12px}
+
+/* Amazona y Guardiana: sin parpadeo, brillo que va y viene */
+.avatar-amazona,.avatar-guardiana,.avatar-guerrero{position:relative;overflow:hidden;
+  animation:brillo-avatar 3.6s ease-in-out infinite}
+@keyframes brillo-avatar{
+  0%,100%{filter:brightness(1) drop-shadow(0 0 0 rgba(255,209,102,0))}
+  50%{filter:brightness(1.14) drop-shadow(0 0 14px rgba(255,209,102,.65))}}
+.avatares .avatar-amazona,.avatares .avatar-guardiana,.avatares .avatar-guerrero,
+.columna-grafica .avatar-amazona,.columna-grafica .avatar-guardiana,.columna-grafica .avatar-guerrero{
+  animation:brillo-avatar 3.6s ease-in-out infinite,flotar-criatura 3.2s ease-in-out infinite}
+
+/* Brillo de color por personaje */
+.avatar-furiosa{--brillo:rgba(53,182,232,.75)}
+.avatar-pop-blanco{--brillo:rgba(188,216,255,.8)}
+.avatar-pop-negro{--brillo:rgba(207,214,228,.75)}
+.avatar-sueno{--brillo:rgba(46,230,200,.7)}
+.avatar-trueno{--brillo:rgba(255,122,60,.8)}
+.avatar-dracula{--brillo:rgba(255,59,78,.8)}
+.avatar-furiosa,.avatar-pop-blanco,.avatar-pop-negro,.avatar-sueno,.avatar-trueno,.avatar-dracula{
+  animation:brillo-color 3.6s ease-in-out infinite}
+.avatares .avatar-furiosa,.avatares .avatar-pop-blanco,.avatares .avatar-pop-negro,
+.avatares .avatar-sueno,.avatares .avatar-trueno,.avatares .avatar-dracula,
+.columna-grafica .avatar-furiosa,.columna-grafica .avatar-pop-blanco,.columna-grafica .avatar-pop-negro,
+.columna-grafica .avatar-sueno,.columna-grafica .avatar-trueno,.columna-grafica .avatar-dracula{
+  animation:brillo-color 3.6s ease-in-out infinite,flotar-criatura 3.2s ease-in-out infinite}
+@keyframes brillo-color{
+  0%,100%{filter:brightness(1) drop-shadow(0 0 0 transparent)}
+  50%{filter:brightness(1.15) drop-shadow(0 0 15px var(--brillo))}}
+
+/* Gambito de Dama: destello cobre */
+.avatar-gambito{--brillo:rgba(224,122,60,.8);
+  animation:brillo-color 3.6s ease-in-out infinite}
+.avatares .avatar-gambito,.columna-grafica .avatar-gambito{
+  animation:brillo-color 3.6s ease-in-out infinite,flotar-criatura 3.2s ease-in-out infinite}
+
+/* Rockero Demonio: brillo plateado */
+.avatar-rockero{--brillo:rgba(192,200,216,.85);
+  animation:brillo-color 3.6s ease-in-out infinite}
+.avatares .avatar-rockero,.columna-grafica .avatar-rockero{
+  animation:brillo-color 3.6s ease-in-out infinite,flotar-criatura 3.2s ease-in-out infinite}
+
+
+/* Loba: brillo dorado ámbar */
+.avatar-loba{--brillo:rgba(217,164,65,.85);
+  animation:brillo-color 3.6s ease-in-out infinite}
+.avatares .avatar-loba,.columna-grafica .avatar-loba{
+  animation:brillo-color 3.6s ease-in-out infinite,flotar-criatura 3.2s ease-in-out infinite}
+
+/* Exploradora y Espía de Rojo: parpadeo (sprites corregidos) */
+
+/* Al elegir, las demás opciones se apagan en gris */
+.opciones:has(.opcion.elegida) .opcion:not(.elegida){
+  opacity:.32;filter:grayscale(1)}
+
+/* Lobby TV en laptop: logo y QR menores, avatar grande y completo */
+.central .logo-partryvia.logo-tv{max-height:13vh;width:auto}
+.central .codigo{font-size:clamp(34px,6vh,60px)}
+.central .qrs img{max-height:26vh}
+.central .jugadores{max-height:none;overflow:visible;margin:6px 0}
+.central .tarjeta{padding:8px 14px}
+.central .tarjeta .avatar-sprite.grande{width:118px;height:118px}
+
+/* Barra minimalista con solo el nombre */
+.barra-nombre{background:#2e2e38;color:#fff;text-align:center;font-weight:800;
+  font-size:19px;padding:8px 12px;border-radius:10px;margin:0 auto 8px;max-width:640px}
+.instruccion-moderada{font-size:16px}
+h1.titulo-eliminacion{text-align:center}
+
+/* Modal grande de avatar */
+.modal-avatar-fondo{position:fixed;inset:0;background:rgba(10,8,24,.72);z-index:60;
+  display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-avatar{background:var(--panel2);border-radius:22px;padding:22px;text-align:center;
+  width:min(340px,92vw);box-shadow:0 18px 50px rgba(0,0,0,.5);animation:entrar .25s ease both}
+.modal-avatar .avatar-sprite.enorme{width:230px;height:230px;margin:0 auto 14px}
+.modal-avatar button{width:100%}

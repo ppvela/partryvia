@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de preguntas · Trivia Criaturitas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <h1>🗂️ Panel de preguntas</h1>
+  <div class="panel" id="resumen"><p class="espera">Cargando el banco…</p></div>
+
+  <form class="panel" id="importar">
+    <label>Clave de administrador (solo si el servidor la pide)</label>
+    <input id="clave" type="password" placeholder="Déjala vacía en local">
+    <label>Archivo de preguntas (.xlsx, .csv o .json)</label>
+    <input id="archivo" type="file" accept=".xlsx,.csv,.json">
+    <p class="espera">Opción múltiple en Excel/CSV con columnas:
+      <code>pregunta, opcion_1, opcion_2, opcion_3, opcion_4, correcta, categoria</code>
+      (correcta del 1 al 4; categoria es opcional).
+      Preguntas especiales en JSON con claves
+      <code>relacionar, estimacion, quien, dilema</code>.</p>
+    <label>…o pega aquí el contenido CSV/JSON</label>
+    <textarea id="contenido" rows="7" style="width:100%;border-radius:12px;padding:12px;font-size:15px"
+      placeholder="pregunta,opcion_1,opcion_2,opcion_3,opcion_4,correcta,categoria"></textarea>
+    <button type="submit" id="simular">🔍 Revisar (sin importar)</button>
+    <button type="button" id="confirmar" disabled>✅ Importar las preguntas nuevas</button>
+  </form>
+  <div class="panel" id="resultado" hidden></div>
+  <p class="espera"><a href="/" style="color:var(--acento)">← Volver al juego</a></p>
+</main>
+<div id="aviso" role="status"></div>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+?ARTRYVIA — para compartir
+
+1. Extrae todo el contenido de este zip en una carpeta.
+2. Primera vez en esa computadora: doble clic en Instalar_primera_vez.bat y sigue las instrucciones.
+3. Para jugar: doble clic en iniciar.bat. Se abre el navegador con el codigo QR.
+4. La computadora y todos los telefonos deben estar en la MISMA red Wi-Fi.
+5. Con TV/monitor/proyector: muestra la pantalla de la computadora y escanean el QR.
+   Sin TV: cada quien juega en su telefono con el codigo de sala.
+
+La infografia como-se-juega-partryvia.png explica el juego y el PDF instalacion-partryvia.pdf trae los pasos con solucion de problemas.

@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "express": "^4.19.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.7.5",
+    "xlsx": "^0.18.5"
+  },
+  "description": "Trivia Criaturitas: juego por salas con pantalla central y teléfonos como controles",
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "trivia-criaturitas",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/partida-simulada.js && node test/tipos-nuevos.js && node test/eliminacion.js && node test/dados-llamada.js && node test/solo-movil.js && node test/admin-importar.js && node test/historial.js"
+  },
+  "version": "1.25.17"
+}

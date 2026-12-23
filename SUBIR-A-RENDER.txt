@@ -1,0 +1,53 @@
+PARTRYVIA EN RENDER (GRATIS) - PASO A PASO
+==========================================
+
+Render necesita el juego en GitHub. Son dos registros
+gratuitos y unos clics. Sin tarjeta.
+
+PASO 1 · Cuenta en GitHub (si no tienes)
+  Entra a github.com y crea tu cuenta gratuita.
+
+PASO 2 · Sube el juego a GitHub
+  1. En GitHub pulsa el boton + (arriba a la derecha)
+     y elige "New repository".
+  2. Nombre: partryvia. Dejalo Publico y pulsa
+     "Create repository".
+  3. En la pagina que sigue pulsa el enlace
+     "uploading an existing file".
+  4. Arrastra TODO el contenido de esta carpeta
+     (no la carpeta, lo de adentro: server.js,
+     package.json, render.yaml, public, data...).
+     Si arrastrar carpetas falla, sube primero los
+     archivos sueltos y luego entra a cada carpeta
+     public y data y sube su contenido igual.
+  5. Abajo pulsa "Commit changes".
+
+PASO 3 · Cuenta en Render
+  Entra a render.com, pulsa "Get Started" y entra
+  con tu cuenta de GitHub (boton GitHub). Autoriza.
+
+PASO 4 · Crea el servicio
+  1. Pulsa "New +" y elige "Blueprint".
+  2. Elige tu repositorio partryvia y pulsa Connect.
+  3. Render lee el archivo render.yaml solo y propone
+     el servicio "partryvia" en plan Free.
+  4. Pulsa "Apply" y espera unos minutos a que diga
+     "Live".
+
+PASO 5 · A jugar
+  Tu direccion sera algo como:
+      https://partryvia.onrender.com
+  (si el nombre esta ocupado, Render agrega letras;
+  la direccion exacta aparece arriba en tu servicio).
+  Comparte esa direccion: el QR ya funciona desde
+  cualquier red, no necesitan estar en tu Wi-Fi.
+
+COSAS QUE DEBES SABER DEL PLAN GRATIS
+  - Si nadie entra por 15 minutos, el juego se duerme.
+    La primera persona que entre esperara cerca de un
+    minuto a que despierte. Es normal, no esta roto.
+  - El historial de preguntas vistas se borra cuando el
+    servicio se reinicia. El juego funciona igual.
+  - Para actualizar el juego: sube los archivos nuevos
+    a GitHub (igual que el paso 2) y Render lo vuelve
+    a publicar solo.
