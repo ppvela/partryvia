@@ -1181,7 +1181,7 @@ function textoRevelacionJugador(mio) {
   if (p.tipo === 'relacionar') {
     const aciertos = Array.isArray(miRespuesta)
       ? miRespuesta.filter((pos, i) => pos === p.parejasCorrectas[i]).length : 0;
-    return `<h1>${aciertos} de 4 parejas 🎯</h1>
+    return `<h1>${aciertos} de ${p.izquierda.length} parejas 🎯</h1>
       <div class="parejas-correctas">${p.izquierda.map((izq, i) =>
         `<div>${esc(izq)} → <b>${esc(p.derecha[p.parejasCorrectas[i]])}</b></div>`).join('')}</div>`;
   }
