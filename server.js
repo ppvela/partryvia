@@ -868,7 +868,7 @@ app.get('/api/categorias', (_req, res) => {
 });
 
 app.post('/api/salas', async (req, res) => {
-  const { rondas = 10, segundos = 30, categoria = 'Todas', tipos, parejas = 3, eliminacion = true, juegoEliminacion, modo, origen, fondo } = req.body || {};
+  const { rondas = 10, segundos = 30, categoria = 'Todas', tipos, parejas = 3, eliminacion = false, juegoEliminacion, modo, origen, fondo } = req.body || {};
   const codigo = nuevoCodigo();
   const sala = {
     codigo,
@@ -965,6 +965,7 @@ io.on('connection', (socket) => {
       const existente = [...sala.jugadores.values()].find((j) => j.token === jugadorToken);
       if (existente) {
         existente.conectado = true;
+        clearTimeout(sala.temporizadorAnfitrion);
         existente.socketId = socket.id;
         socket.data = { codigo: sala.codigo, jugadorId: existente.id };
         socket.join(`sala:${sala.codigo}`);
@@ -1014,6 +1015,25 @@ io.on('connection', (socket) => {
     const jugador = sala && sala.jugadores.get(socket.data.jugadorId);
     return { sala, jugador };
   }
+
+  socket.on('anfitrion:expulsar', ({ jugadorId } = {}, ack) => {
+    const { sala, jugador } = jugadorActual();
+    if (!sala || !jugador || !jugador.esAnfitrion) return ack && ack({ ok: false, error: 'Solo el anfitrión puede expulsar' });
+    const objetivo = sala.jugadores.get(String(jugadorId || ''));
+    if (!objetivo) return ack && ack({ ok: false, error: 'Jugador no encontrado' });
+    if (objetivo.conectado) return ack && ack({ ok: false, error: 'Solo se puede expulsar a quien está desconectado' });
+    sala.jugadores.delete(objetivo.id);
+    if (sala.actual) {
+      sala.actual.condenados = (sala.actual.condenados || []).filter((id) => id !== objetivo.id);
+      sala.actual.seguros = (sala.actual.seguros || []).filter((id) => id !== objetivo.id);
+    }
+    if (sala.eliminacion) {
+      sala.eliminacion.condenados = sala.eliminacion.condenados.filter((id) => id !== objetivo.id);
+      sala.eliminacion.seguros = sala.eliminacion.seguros.filter((id) => id !== objetivo.id);
+    }
+    emitirEstado(sala);
+    ack && ack({ ok: true });
+  });
 
   socket.on('anfitrion:iniciar', (_datos, ack) => {
     const { sala, jugador } = jugadorActual();
@@ -1259,6 +1279,17 @@ io.on('connection', (socket) => {
     if (!sala || !jugador) return;
     if (jugador.socketId !== socket.id) return; // ya reconectó en otro socket
     jugador.conectado = false;
+    if (jugador.esAnfitrion) {
+      clearTimeout(sala.temporizadorAnfitrion);
+      sala.temporizadorAnfitrion = setTimeout(() => {
+        if (jugador.conectado || !jugador.esAnfitrion) return;
+        const siguiente = [...sala.jugadores.values()].find((j) => j.conectado && j.id !== jugador.id);
+        if (!siguiente) return;
+        jugador.esAnfitrion = false;
+        siguiente.esAnfitrion = true;
+        emitirEstado(sala);
+      }, 60000);
+    }
     if (sala.estado === 'pregunta' && todosRespondieron(sala)) cerrarRonda(sala);
     else if (sala.estado === 'eliminacion' && faseEliminacionCompleta(sala)) cerrarFaseEliminacion(sala);
     else emitirEstado(sala);
