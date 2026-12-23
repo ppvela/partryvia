@@ -449,7 +449,7 @@ async function pantallaCrearSala(modo = 'central') {
       <select id="fondo">${FONDOS.map((f) => `<option value="${f.id}">${f.nombre}</option>`).join('')}</select>
       <label>Eliminación tras fallar</label>
       <div class="tipos">
-        <label><input type="checkbox" id="eliminacion" checked> Minijuegos tras fallar (cócteles con veneno, llave, dados, llamada y ruleta): salvarse +500, perder −500</label>
+        <label><input type="checkbox" id="eliminacion"> Minijuegos tras fallar (cócteles con veneno, llave, dados, llamada y ruleta): salvarse +500, perder −500</label>
       </div>
       </div>
       <button class="boton-crear">Crear sala</button>
@@ -1089,23 +1089,25 @@ function cerrarModalAvatar() {
 
 function controlesAnfitrion() {
   if (!yo?.esAnfitrion) return '';
+  const expulsar = estado.jugadores.filter((j) => !j.conectado && j.id !== yo.jugadorId)
+    .map((j) => `<button class="secundario expulsar" data-expulsar="${j.id}">Expulsar a ${esc(j.nickname)} (desconectado)</button>`).join('');
   const pausa = ['pregunta', 'suspenso', 'revelacion', 'eliminacion',
     'resultado_eliminacion', 'podio'].includes(estado.estado)
     ? `<button id="pausa" class="secundario">${estado.pausado
         ? '▶ Continuar automático' : '⏸ Pausar'}</button>` : '';
   if (estado.estado === 'lobby') {
-    return `<button id="iniciar" ${estado.jugadores.length < 1 ? 'disabled' : ''}>▶ Iniciar el juego</button>`;
+    return `<button id="iniciar" ${estado.jugadores.length < 1 ? 'disabled' : ''}>▶ Iniciar el juego</button>` + expulsar;
   }
   if (estado.estado === 'revelacion') {
     const hayEliminacion = estado.config.eliminacion && (estado.condenados || []).length > 0;
-    return `<button id="siguiente">${hayEliminacion ? 'Al juego de eliminación' : 'Ver posiciones →'}</button>` + pausa;
+    return `<button id="siguiente">${hayEliminacion ? 'Al juego de eliminación' : 'Ver posiciones →'}</button>` + pausa + expulsar;
   }
-  if (estado.estado === 'resultado_eliminacion') return '<button id="siguiente">Ver posiciones →</button>' + pausa;
+  if (estado.estado === 'resultado_eliminacion') return '<button id="siguiente">Ver posiciones →</button>' + pausa + expulsar;
   if (estado.estado === 'podio') {
-    return `<button id="siguiente">${estado.ronda >= estado.config.rondas ? 'Ver podio final' : 'Siguiente pregunta →'}</button>` + pausa;
+    return `<button id="siguiente">${estado.ronda >= estado.config.rondas ? 'Ver podio final' : 'Siguiente pregunta →'}</button>` + pausa + expulsar;
   }
-  if (estado.estado === 'final') return '<button id="revancha">🔁 Revancha</button>';
-  return pausa;
+  if (estado.estado === 'final') return '<button id="revancha">🔁 Revancha</button>' + expulsar;
+  return pausa + expulsar;
 }
 
 
@@ -1490,6 +1492,8 @@ function renderJugador() {
     socket.emit('anfitrion:pausa', {}, (r) => { if (!r.ok) mostrarAviso(r.error); }));
   document.getElementById('revancha')?.addEventListener('click', () =>
     socket.emit('anfitrion:revancha', {}, (r) => { if (!r.ok) mostrarAviso(r.error); }));
+  app.querySelectorAll('[data-expulsar]').forEach((b) => b.addEventListener('click', () =>
+    socket.emit('anfitrion:expulsar', { jugadorId: b.dataset.expulsar }, (r) => { if (!r.ok) mostrarAviso(r.error); })));
   parcheDinamico();
 }
 
@@ -1503,6 +1507,10 @@ socket.on('estado', (nuevo) => {
   document.body.dataset.fase =
     ['eliminacion', 'resultado_eliminacion'].includes(nuevo.estado) ? 'minijuego' : '';
   estado = nuevo;
+  if (yo) {
+    const mio = nuevo.jugadores.find((j) => j.id === yo.jugadorId);
+    if (mio) yo.esAnfitrion = mio.esAnfitrion;
+  }
   sonidosDeTransicion(nuevo);
   const clave = `${estado.ronda}:${estado.pregunta?.fase || ''}:${estado.estado}`;
   if (estado.estado === 'pregunta' && clave !== claveRonda) {
