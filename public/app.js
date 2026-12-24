@@ -1140,8 +1140,8 @@ function bombaHTML(p, elegida, correcta, procesando = false) {
       <div class="bomba-panel">
         <span class="tornillo ti"></span><span class="tornillo td"></span>
         <span class="tornillo bi"></span><span class="tornillo bd"></span>
-        <div class="bomba-pantalla">${pantalla}${cuenta}</div>
-        <div class="bomba-luces"><span></span><span></span><span></span></div>
+        <div class="bomba-pantalla"><div class="bomba-texto">${pantalla}${cuenta}</div>
+          <div class="bomba-luces"><span></span><span></span><span></span></div></div>
       </div>
     </div>
     <div class="cables">${p.opciones.map((op, i) => {

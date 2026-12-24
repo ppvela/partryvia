@@ -686,3 +686,12 @@ h1.titulo-eliminacion{text-align:center}
   .bomba-cilindro { width: 30px; }
   .bomba-panel { padding: 22px 18px 14px; }
 }
+
+/* Lucecitas dentro de la pantalla verde, con su espacio */
+.bomba-pantalla { justify-content: space-between; }
+.bomba-texto { display: flex; flex-direction: column; gap: .35em; }
+.bomba-luces { margin-top: 16px; padding-top: 12px; border-top: 2px solid rgba(87,255,154,.25); }
+.bomba.explotada .bomba-luces { border-top-color: rgba(255,90,60,.35); }
+.bomba.explotada { animation: temblor .55s ease-in-out 3; }
+.bomba.explotada .bomba-pantalla { color: #ff7a66; }
+.bomba.explotada .bomba-luces span { background: #ff2d1e; box-shadow: 0 0 16px #ff2d1e; }
