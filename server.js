@@ -110,7 +110,11 @@ app.get('/api/salud', (_req, res) => res.json({
   especiales: Object.values(ESPECIALES).reduce((a, v) => a + v.length, 0),
   salas: salas.size,
 }));
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'public'), {
+  setHeaders(res, ruta) {
+    if (/\.(html|js|css)$/.test(ruta)) res.setHeader('Cache-Control', 'no-cache');
+  },
+}));
 
 // Fondos de la temática de criaturitas; los ids viejos de Halloween se
 // traducen para que una sala o un teléfono con el fondo guardado no se rompa.
