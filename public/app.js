@@ -1132,7 +1132,7 @@ function bombaHTML(p, elegida, correcta, procesando = false) {
     ? (elegida === correcta ? '✔ DESACTIVADA' : '💥 ¡BOOM!')
     : esc(p.texto);
   const cuenta = correcta != null ? ''
-    : (procesando || elegida != null
+    : (procesando
       ? '<div class="bomba-cuenta">procesando…</div>'
       : '<div class="bomba-cuenta" id="cuenta-bomba">00:30</div>');
   return `<div class="bomba ${estadoBomba}">
@@ -1348,8 +1348,6 @@ function pintarPrediccionesLocal() {
 function marcarElegida(boton) {
   boton.classList.add('elegida');
   deshabilitarRespuesta();
-  const cuenta = document.getElementById('cuenta-bomba');
-  if (cuenta) { cuenta.removeAttribute('id'); cuenta.textContent = 'procesando…'; }
   if (boton.classList.contains('cable')) {
     boton.classList.add('cortado');
     app.querySelectorAll('.cable').forEach((c) => {
@@ -1397,9 +1395,7 @@ function renderJugador() {
       + (p.tipo === 'cable' ? '' : '<p class="suspenso-texto">⏳ Procesando respuestas…</p>');
   } else if (estado.estado === 'revelacion') {
     const p = estado.pregunta;
-    cuerpo = p.tipo === 'cable'
-      ? bombaHTML(p, miRespuesta, null, true)
-      : `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`
+    cuerpo = (p.tipo === 'cable' ? '' : `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`)
       + (p.tipo === 'opcion_multiple'
         ? `<div class="opciones"><div class="opcion correcta ${miRespuesta === p.correcta ? 'elegida' : ''}"><span class="letra">${LETRAS[p.correcta - 1]}</span><span>${esc(p.opciones[p.correcta - 1])}</span><span class="paloma">✔</span></div></div>`
         : '')
