@@ -630,3 +630,19 @@ h1.titulo-eliminacion{text-align:center}
 .central .bomba { max-width: 880px; }
 .central .cable-linea { height: 150px; width: 34px; }
 .central .cable-nombre { font-size: 1.3rem; }
+
+/* Bomba con imagen: cilindros y panel */
+.bomba { max-width: 760px; }
+.bomba-panel { position: relative; background: none; border: none; box-shadow: none; padding: 0; }
+.bomba-imagen { width: 100%; display: block; filter: drop-shadow(0 16px 30px rgba(0,0,0,.55)); }
+.bomba-pantalla { position: absolute; left: 19.5%; right: 19.5%; top: 37%; height: 40%;
+  background: transparent; box-shadow: none; padding: 2% 4%;
+  display: flex; flex-direction: column; justify-content: center; gap: .35em;
+  font-size: clamp(.95rem, 3.4vw, 1.45rem); }
+.bomba-cuenta { font-size: 1.7em; letter-spacing: .12em; text-align: center; }
+.bomba.desactivada .bomba-pantalla, .bomba.explotada .bomba-pantalla { align-items: center; }
+.cables { margin-top: 2px; padding: 0 12%; }
+.cable-linea { height: 92px; }
+.central .bomba { max-width: 1080px; }
+.central .bomba-pantalla { font-size: clamp(1.3rem, 2.6vw, 2.1rem); }
+.central .cable-linea { height: 120px; }
