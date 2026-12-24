@@ -46,6 +46,7 @@ const TIPOS = {
   estimacion: 'Estimación numérica',
   quien: '¿Quién de los participantes…?',
   dilema: 'Dilema moral',
+  cable: '💣 Corta el cable',
 };
 
 // Criaturitas en render 3D (no existen, como Jolly, pero son
@@ -199,7 +200,7 @@ function estadoPublico(sala) {
       cierraEn: sala.actual.cierraEn, segundos: sala.config.segundos,
       suspensoHasta: sala.actual.suspensoHasta || null,
     };
-    if (tipo === 'opcion_multiple') base.pregunta.opciones = q.opciones;
+    if (['opcion_multiple','cable'].includes(tipo)) base.pregunta.opciones = q.opciones;
     if (tipo === 'relacionar') {
       base.pregunta.izquierda = q.izquierda;
       base.pregunta.derecha = sala.actual.derechaMostrada.map((i) => q.derecha[i]);
@@ -207,7 +208,7 @@ function estadoPublico(sala) {
     if (tipo === 'estimacion') base.pregunta.unidad = q.unidad;
     if (['revelacion', 'podio'].includes(sala.estado)) {
       base.condenados = sala.actual.condenados || [];
-      if (tipo === 'opcion_multiple') base.pregunta.correcta = q.correcta;
+      if (['opcion_multiple','cable'].includes(tipo)) base.pregunta.correcta = q.correcta;
       if (tipo === 'relacionar') {
         base.pregunta.parejasCorrectas = q.izquierda.map((_, i) => sala.actual.derechaMostrada.indexOf(i));
       }
@@ -361,7 +362,7 @@ function revelar(sala) {
   const limiteMs = sala.config.segundos * 1000;
   sala.actual.puntosRonda = new Map([...sala.jugadores.keys()].map((id) => [id, 0]));
 
-  if (tipo === 'opcion_multiple') {
+  if (['opcion_multiple', 'cable'].includes(tipo)) {
     for (const [id, r] of respuestas) {
       if (r.valor === pregunta.correcta) sala.actual.puntosRonda.set(id, 1000);
     }
@@ -405,7 +406,7 @@ function revelar(sala) {
   }
   sala.actual.condenados = [];
   sala.actual.seguros = [];
-  if (sala.config.eliminacion && ['opcion_multiple', 'relacionar'].includes(tipo)) {
+  if (sala.config.eliminacion && ['opcion_multiple', 'relacionar', 'cable'].includes(tipo)) {
     let distanciaMaxima = null;
     if (tipo === 'estimacion' && respuestas.size > 0) {
       distanciaMaxima = Math.max(...[...respuestas.values()]
@@ -414,7 +415,7 @@ function revelar(sala) {
     for (const jugador of sala.jugadores.values()) {
       const r = respuestas.get(jugador.id);
       let acerto = false;
-      if (tipo === 'opcion_multiple') acerto = Boolean(r) && r.valor === pregunta.correcta;
+      if (['opcion_multiple','cable'].includes(tipo)) acerto = Boolean(r) && r.valor === pregunta.correcta;
       if (tipo === 'relacionar') {
         acerto = Boolean(r) && r.valor.filter((pos, i) => sala.actual.derechaMostrada[pos] === i).length >= Math.max(2, pregunta.izquierda.length - 1);
       }
@@ -1057,7 +1058,7 @@ io.on('connection', (socket) => {
     if (mapa.has(jugador.id)) return ack && ack({ ok: false, error: 'Ya respondiste' });
 
     let valor;
-    if (tipo === 'opcion_multiple') {
+    if (['opcion_multiple', 'cable'].includes(tipo)) {
       valor = Number(datos.opcion);
       if (![1, 2, 3, 4].includes(valor)) return ack && ack({ ok: false, error: 'Opción inválida' });
     } else if (tipo === 'relacionar') {
