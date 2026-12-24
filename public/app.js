@@ -362,8 +362,9 @@ function barraTiempo() {
 function arrancarReloj() {
   clearInterval(temporizadorId);
   const barra = document.getElementById('barra');
+  const cuentaBomba = document.getElementById('cuenta-bomba');
   const fuente = estado.estado === 'eliminacion' ? estado.eliminacion : estado.pregunta;
-  if (!barra || !fuente) return;
+  if ((!barra && !cuentaBomba) || !fuente) return;
   const total = fuente.segundos * 1000;
   let ultimoSegundo = null;
   const tick = () => {
@@ -373,10 +374,12 @@ function arrancarReloj() {
       ultimoSegundo = segundosRestantes;
       sonar('tick');
     }
-    barra.style.width = `${(restante / total) * 100}%`;
+    if (barra) barra.style.width = `${(restante / total) * 100}%`;
+    if (cuentaBomba) cuentaBomba.textContent =
+      `00:${String(segundosRestantes).padStart(2, '0')}`;
     const textoSegundos = document.getElementById('segundos-restantes');
     if (textoSegundos) textoSegundos.textContent = `${segundosRestantes} s`;
-    barra.classList.toggle('urgente', segundosRestantes <= 5);
+    if (barra) barra.classList.toggle('urgente', segundosRestantes <= 5);
     if (restante <= 0) clearInterval(temporizadorId);
   };
   tick();
@@ -562,7 +565,10 @@ function contenidoCentral() {
           ? 'Fase 1: cada quien responde Sí o No en su teléfono.'
           : 'Fase 2: adivinen qué respondió cada uno de los demás. 200 puntos por acierto.'}</p>`;
   }
-  let cuerpo = `<div class="escena-tv">
+  let cuerpo = p.tipo === 'cable'
+    ? `<div class="escena-tv">${bombaHTML(p, revelando ? p.correcta : null,
+        revelando ? p.correcta : null, suspenso)}</div>`
+    : `<div class="escena-tv">
     ${revelando || suspenso ? '' : barraTiempo()}
     <div class="pergamino ${suspenso ? 'en-suspenso' : ''}">${interior}
       ${suspenso ? '<div class="suspenso-texto">⏳ Procesando respuestas…</div>' : ''}
@@ -1120,13 +1126,23 @@ const COLORES_CABLE = {
   Naranja: '#f07f13', Rosa: '#f27bb5', Violeta: '#8b5cf6', Negro: '#23232b',
   Blanco: '#f5f5f0', Gris: '#8d9299', 'Marrón': '#8a5a33', Dorado: '#d4af37', Plateado: '#c0c6cc',
 };
-function bombaHTML(p, elegida, correcta) {
+function bombaHTML(p, elegida, correcta, procesando = false) {
   const estadoBomba = correcta == null ? '' : (elegida === correcta ? 'desactivada' : 'explotada');
+  const pantalla = correcta != null
+    ? (elegida === correcta ? '✔ DESACTIVADA' : '💥 ¡BOOM!')
+    : esc(p.texto);
+  const cuenta = correcta != null ? ''
+    : (procesando || elegida != null
+      ? '<div class="bomba-cuenta">procesando…</div>'
+      : '<div class="bomba-cuenta" id="cuenta-bomba">00:30</div>');
   return `<div class="bomba ${estadoBomba}">
-    <div class="bomba-panel">
-      <div class="bomba-pantalla">${correcta == null ? esc(p.texto)
-        : (elegida === correcta ? '✔ DESACTIVADA' : '💥 ¡BOOM!')}</div>
-      <div class="bomba-luces"><span></span><span></span><span></span></div>
+    <div class="bomba-caja">
+      <div class="bomba-panel">
+        <span class="tornillo ti"></span><span class="tornillo td"></span>
+        <span class="tornillo bi"></span><span class="tornillo bd"></span>
+        <div class="bomba-pantalla">${pantalla}${cuenta}</div>
+        <div class="bomba-luces"><span></span><span></span><span></span></div>
+      </div>
     </div>
     <div class="cables">${p.opciones.map((op, i) => {
       const color = COLORES_CABLE[op] || '#888';
@@ -1332,6 +1348,14 @@ function pintarPrediccionesLocal() {
 function marcarElegida(boton) {
   boton.classList.add('elegida');
   deshabilitarRespuesta();
+  const cuenta = document.getElementById('cuenta-bomba');
+  if (cuenta) { cuenta.removeAttribute('id'); cuenta.textContent = 'procesando…'; }
+  if (boton.classList.contains('cable')) {
+    boton.classList.add('cortado');
+    app.querySelectorAll('.cable').forEach((c) => {
+      if (c !== boton) c.classList.add('apagado');
+    });
+  }
 }
 
 function renderJugador() {
@@ -1354,22 +1378,28 @@ function renderJugador() {
 `;
   } else if (estado.estado === 'pregunta') {
     const p = estado.pregunta;
-    cuerpo = `${barraTiempo()}
+    cuerpo = p.tipo === 'cable'
+      ? interfazRespuesta(mio)
+      : `${barraTiempo()}
       <div class="pregunta pregunta-telefono">${esc(p.texto)}</div>
       ${p.tipo === 'opcion_multiple' ? '' : bannerInstrucciones(instruccionPregunta(p))}
       ${interfazRespuesta(mio)}
       <p class="espera" id="estado-respuesta" ${mio?.respondio ? '' : 'hidden'}>Respuesta enviada</p>`;
   } else if (estado.estado === 'suspenso') {
     const p = estado.pregunta;
-    cuerpo = `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`
+    cuerpo = p.tipo === 'cable'
+      ? bombaHTML(p, miRespuesta, null, true)
+      : `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`
       + (p.tipo === 'opcion_multiple'
         ? `<div class="opciones">${p.opciones.map((op, i) =>
             `<div class="opcion suspenso-opcion ${miRespuesta === i + 1 ? 'elegida' : ''}"><span class="letra">${LETRAS[i]}</span><span>${esc(op)}</span></div>`).join('')}</div>`
         : '')
-      + '<p class="suspenso-texto">⏳ Procesando respuestas…</p>';
+      + (p.tipo === 'cable' ? '' : '<p class="suspenso-texto">⏳ Procesando respuestas…</p>');
   } else if (estado.estado === 'revelacion') {
     const p = estado.pregunta;
-    cuerpo = `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`
+    cuerpo = p.tipo === 'cable'
+      ? bombaHTML(p, miRespuesta, null, true)
+      : `<div class="pregunta pregunta-telefono">${esc(p.texto)}</div>`
       + (p.tipo === 'opcion_multiple'
         ? `<div class="opciones"><div class="opcion correcta ${miRespuesta === p.correcta ? 'elegida' : ''}"><span class="letra">${LETRAS[p.correcta - 1]}</span><span>${esc(p.opciones[p.correcta - 1])}</span><span class="paloma">✔</span></div></div>`
         : '')
