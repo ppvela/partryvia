@@ -464,6 +464,20 @@ async function pantallaCrearSala(modo = 'central') {
     document.querySelectorAll('.hoja').forEach((h) =>
       h.classList.toggle('activa', h.dataset.hoja === b.dataset.pestana));
   }));
+  try {
+    const tiposGuardados = JSON.parse(localStorage.getItem('trivia:tipos') || 'null');
+    if (Array.isArray(tiposGuardados) && tiposGuardados.length) {
+      document.querySelectorAll('input[name=tipo]').forEach((c) => {
+        c.checked = tiposGuardados.includes(c.value);
+      });
+    }
+  } catch { /* sin guardado */ }
+  document.querySelectorAll('input[name=tipo]').forEach((c) =>
+    c.addEventListener('change', () => {
+      const marcados = [...document.querySelectorAll('input[name=tipo]:checked')]
+        .map((x) => x.value);
+      localStorage.setItem('trivia:tipos', JSON.stringify(marcados));
+    }));
   const selectorFondo = document.getElementById('fondo');
   selectorFondo.value = normalizarFondo(localStorage.getItem('trivia:fondo') || 'nubes');
   aplicarFondo(selectorFondo.value);
@@ -1372,6 +1386,8 @@ function renderJugador() {
         <p class="espera">Comparte este código o el enlace para que entren los demás.</p>
         <button id="compartir">📤 Compartir enlace de la sala</button>` : ''}
       <div class="jugadores">${estado.jugadores.map(tarjetaJugador).join('')}</div>
+      <p class="espera">Tipos de pregunta: ${(estado.config.tipos || [])
+        .map((t) => estado.tipos?.[t] || t).join(' · ')}</p>
       <p class="espera">${yo.esAnfitrion ? 'Cuando estén todos, inicia el juego.' : 'Esperando a que el anfitrión inicie…'}</p>
 `;
   } else if (estado.estado === 'pregunta') {

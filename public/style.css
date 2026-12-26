@@ -695,3 +695,11 @@ h1.titulo-eliminacion{text-align:center}
 .bomba.explotada { animation: temblor .55s ease-in-out 3; }
 .bomba.explotada .bomba-pantalla { color: #ff7a66; }
 .bomba.explotada .bomba-luces span { background: #ff2d1e; box-shadow: 0 0 16px #ff2d1e; }
+
+/* Cables saliendo de debajo de la caja negra */
+.bomba-caja { position: relative; z-index: 2; }
+.cables { position: relative; z-index: 1; margin-top: -34px; padding-top: 0; }
+.cable-linea { height: 118px; border-radius: 0 0 13px 13px; }
+.cable.cortado .cable-linea {
+  clip-path: polygon(0 0, 100% 0, 100% 34%, 52% 44%, 100% 54%, 100% 100%, 0 100%, 0 54%, 48% 44%, 0 34%); }
+.central .cable-linea { height: 146px; }
