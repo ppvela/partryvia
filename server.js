@@ -57,6 +57,7 @@ const AVATARES = [
   { id: 'jolly', nombre: 'Jolly', emoji: '✨', color: '#f5e6c8' },
   { id: 'coraline', nombre: 'Coraline', emoji: '🌧️', color: '#f2b705' },
   { id: 'gato-negro', nombre: 'Gato Negro', emoji: '🐈‍⬛', color: '#2b2b33' },
+  { id: 'pastora', nombre: 'Pastora Gruñona', emoji: '🐕', color: '#c98a3d' },
   { id: 'gatito', nombre: 'Gatito Gruñón', emoji: '🐈‍⬛', color: '#3a3a44' },
   { id: 'duende', nombre: 'Duende Gruñón', emoji: '🍄', color: '#7a9a3d' },
   { id: 'alien', nombre: 'Alien Gruñón', emoji: '👽', color: '#6f9a5a' },
